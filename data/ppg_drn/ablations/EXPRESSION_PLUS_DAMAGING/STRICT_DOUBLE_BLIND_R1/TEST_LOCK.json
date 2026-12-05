@@ -1,0 +1,11 @@
+{
+  "ablation": "EXPRESSION_PLUS_DAMAGING",
+  "run": "STRICT_DOUBLE_BLIND_R1",
+  "seed": 5101,
+  "best_checkpoint_locked": true,
+  "best_epoch": 1,
+  "best_val_rmse": 2.2112008898923325,
+  "best_checkpoint_sha256": "a2767b70f4883e52f19ec608d44c8fbe31f61e0f108c53afa479ff0600323236",
+  "selection": "validation RMSE only",
+  "locked_utc": "2026-11-01T09:38:26Z"
+}

@@ -1,0 +1,14 @@
+{
+  "run": "STRICT_DOUBLE_BLIND_R3",
+  "seed": 5103,
+  "best_checkpoint_locked": true,
+  "best_epoch": 1,
+  "best_val_rmse": 2.655164744844986,
+  "best_checkpoint_sha256": "d36aaf931c8e8a7e2533a085090a7e8d114ea1f75fada99d15e29c31c6465015",
+  "epochs_run": 7,
+  "selection": "validation RMSE only",
+  "locked_utc": "2026-11-01T08:21:05Z",
+  "model_source_sha256": "0381f0ae7b981a87d388d010884d0c60761da1235d7fa67a42eecfe633d0a25c",
+  "data_module_sha256": "f546077577618f934f832b81bcec37bca49c3132c04c6ed441c477bc982fca5d",
+  "amendment_sha256": "cb98a0e061551ccb9e3531d3fa2de2186553afcce3171ef762388bf73b56dec2"
+}

@@ -1,0 +1,63 @@
+
+STEP 12 — GDSC RESPONSE QUALITY + ASSAY-RANGE POLICY FREEZE
+===========================================================
+
+PRIMARY DRUG UNIVERSE
+---------------------
+Strict chemical identity + graph-ready drugs:
+224
+
+Connectivity-only drugs:
+8
+These are NOT included in primary model training.
+
+PRIMARY RESPONSE
+----------------
+Rows:
+188,968
+
+Cell lines:
+969
+
+Unique drug-cell pairs:
+188,968
+
+Primary target:
+Released GDSC2 LN_IC50
+
+Target transformations:
+No clipping.
+No winsorization.
+No second logarithm.
+No response-value-based exclusion.
+
+ASSAY-RANGE AUDIT
+-----------------
+Within tested range:
+55,431
+
+Below minimum tested concentration:
+733
+
+Above maximum tested concentration:
+132,804
+
+Primary policy:
+All finite released LN_IC50 observations remain in the primary
+response master.
+
+Outside-range fitted IC50 observations are explicitly flagged as
+assay-range extrapolations and are evaluated separately through a
+within-range sensitivity analysis.
+
+CURVE-FIT RMSE
+--------------
+The released GDSC RMSE field is treated as assay curve-fitting
+quality metadata. It is not predictive-model RMSE and is not used as
+a primary inclusion/exclusion criterion.
+
+FINAL STEP12 SCIENTIFIC PASS:
+True
+
+NO TRAIN/VALIDATION/TEST SPLITS WERE GENERATED.
+NO MODEL TRAINING WAS PERFORMED.

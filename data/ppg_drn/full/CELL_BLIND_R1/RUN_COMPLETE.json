@@ -1,0 +1,83 @@
+{
+  "stage": "PPG_DRN-3",
+  "model": "PPG_DRN",
+  "variant": "FULL",
+  "run": "CELL_BLIND_R1",
+  "seed": 5101,
+  "counts": {
+    "TRAIN": 108085,
+    "VALIDATION": 13511,
+    "TEST": 13510,
+    "UNUSED": 0
+  },
+  "best_epoch": 3,
+  "epochs_run": 9,
+  "hit_epoch_cap": false,
+  "best_val_rmse": 1.4875535596963636,
+  "val_rmse_recomputed_from_locked_checkpoint": 1.4875535660083172,
+  "test_metrics": {
+    "FULL": {
+      "RMSE": 1.4866601736864187,
+      "MAE": 1.1377446495583128,
+      "R2": 0.7112729078881008,
+      "PCC": 0.8618757125268569,
+      "SCC": 0.8108121487388149,
+      "N": 13510
+    },
+    "NO_CNV": {
+      "RMSE": 1.4979049571017966,
+      "MAE": 1.1506217177537743,
+      "R2": 0.7068886481208273,
+      "PCC": 0.8619259794653282,
+      "SCC": 0.810718744999667,
+      "N": 13510
+    },
+    "NO_DAMAGING": {
+      "RMSE": 1.4704292180735,
+      "MAE": 1.1261662252284261,
+      "R2": 0.7175429818795986,
+      "PCC": 0.8634478644413713,
+      "SCC": 0.8124048274041257,
+      "N": 13510
+    },
+    "EXPRESSION_ONLY": {
+      "RMSE": 1.5090631166048367,
+      "MAE": 1.163479517427118,
+      "R2": 0.7025055064830725,
+      "PCC": 0.8611839263255762,
+      "SCC": 0.8096146194891035,
+      "N": 13510
+    }
+  },
+  "test_evaluation_count": 1,
+  "train_y_mean": 2.745618013318222,
+  "scaler_train_cells": 570,
+  "drug_overlap": 215,
+  "cell_overlap": 0,
+  "best_checkpoint_sha256": "8e1798a7e75db75fe84d68d5b477f4d28742646c1652f787cb78a9930d30f3c4",
+  "budget": {
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "batch_size": 256,
+    "max_epochs": 30,
+    "patience": 6,
+    "grad_clip": 5.0,
+    "loss": "MSE",
+    "modality_dropout_p": 0.3,
+    "variant": "FULL"
+  },
+  "model_source_sha256": "0381f0ae7b981a87d388d010884d0c60761da1235d7fa67a42eecfe633d0a25c",
+  "data_module_sha256": "f546077577618f934f832b81bcec37bca49c3132c04c6ed441c477bc982fca5d",
+  "amendment_sha256": "cb98a0e061551ccb9e3531d3fa2de2186553afcce3171ef762388bf73b56dec2",
+  "frozen_split_sha256": "a64c591c196775c405ef23dfaf6cac139e77dd3643bd3dec3c4a70369ff1aca3",
+  "minutes": 4.721264700094859,
+  "cuda_nondeterminism": "index_add_/scatter_reduce on CUDA are non-deterministic",
+  "files": {
+    "ATTEMPT_20261101T082823.json": "65da7d25db6094bfdad682bbdb58f5a7d5259143b3359ae83848b9b4c78e30a7",
+    "BEST_CHECKPOINT.pt": "8e1798a7e75db75fe84d68d5b477f4d28742646c1652f787cb78a9930d30f3c4",
+    "TEST_LOCK.json": "5f940b9e1702ea2322c71adfc4930056e06fda7b0f6f7928eb6de24e86a2e857",
+    "TEST_PREDICTIONS.csv": "b6212de96b05eb85995f965e14a95223443491c97d51ceed2320908f6cd070f4",
+    "TRAINING_HISTORY.csv": "e930bc0157f0a8c29d87a723f8ef3a43e4d2ac2769347ff8c22be723eb8f26a6"
+  }
+}

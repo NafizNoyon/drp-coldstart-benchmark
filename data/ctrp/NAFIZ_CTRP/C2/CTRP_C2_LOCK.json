@@ -1,0 +1,32 @@
+{
+  "stage": "CTRP-C2",
+  "protocol_sha256": "b95cd18fc847794b34cb8f6c016481c36d5525129f1c90f6644f69f29bf13aed",
+  "split_sha256": "cb7fa633dd4645affcb4cce8ac4a9c008dd0c7cd21e5bef6416225fbcdd54bec",
+  "test_labels_used": false,
+  "xgboost_version": "3.2.0",
+  "xgboost_device": "cuda",
+  "predictions": {
+    "R1": "d82e3105221486b16254c87f3503a0287547724b945fb1769af80a917972d025",
+    "R2": "8a043fa769b0c80f9bd1f230404379e0995a8134307c1eac83e931310bcc263d",
+    "R3": "136c8ab78d0e8d965e013e9d63e6fc294580a47360a78df778f9cfed90a52f13",
+    "R4": "d80092db698d825b85ec167eb9c035a92497c1f914809d207ba1298176f99f0e",
+    "R5": "4b2d7f8662cc6ca2179c74c05b900b5acdee1481da9221982125cc1b24980442"
+  },
+  "gates": {
+    "LABEL_ROWS_MATCH_PAIRS": true,
+    "CELL_FEATURES_713x146": true,
+    "DRUG_FP_ALL": true,
+    "FEATURE_DIM_1170": true,
+    "R1_PREDS_FINITE": true,
+    "R1_PRED_SHA_MATCH": true,
+    "R2_PREDS_FINITE": true,
+    "R2_PRED_SHA_MATCH": true,
+    "R3_PREDS_FINITE": true,
+    "R3_PRED_SHA_MATCH": true,
+    "R4_PREDS_FINITE": true,
+    "R4_PRED_SHA_MATCH": true,
+    "R5_PREDS_FINITE": true,
+    "R5_PRED_SHA_MATCH": true
+  },
+  "locked_at": "2026-11-02T02:26:20Z"
+}

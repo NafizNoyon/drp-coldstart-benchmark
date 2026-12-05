@@ -1,0 +1,117 @@
+\section{Statistical power and variance decomposition}
+\label{sec:S5}
+All analyses in this section are post hoc, were specified after the main results and re-analyse the locked test predictions without retraining (seed 20261204; $B=2000$ unless stated). They cover all 21 model pairs. Two estimands are distinguished. The per-replicate estimand is the RMSE difference within one strict replicate (21 test drugs $\times$ 72 cell lines), with the two-way bootstrap of the main analysis. The strict-mean estimand is the mean of the three per-replicate differences. Because the three strict test sets share some drugs and cell lines (58 distinct drugs and 195 distinct cell lines in total), its uncertainty was estimated by resampling the union of drugs and the union of cell lines jointly, so that a drug or cell line drawn once receives the same weight in every replicate that contains it; the per-replicate RMSEs were then recomputed with these weights and averaged. The inference tables of the main analysis resampled each replicate independently; joint resampling gave slightly larger standard errors (Table~\ref{tab:reqdrugs}). The minimum detectable difference (MDE) at 80\% power and two-sided $\alpha=0.05$ is $2.80\times$ the bootstrap standard error (SE) of the paired difference. Projections to more than 21 drugs resample drugs with replacement from the 21 observed test drugs ($B=1000$); they assume that these drugs represent the drug population and are extrapolations. Quadrupling the number of resampled cell lines from 72 to 288 changed the SE by a median of -3\% (range -10\% to +7\%, 63 pair-by-replicate comparisons). The drug share describes test-set sampling only: it is the variance under drug-only resampling divided by the sum of the variances under drug-only and cell-only resampling, and it does not include variation between training seeds or splits, which was not measured. Simulations of the bootstrap's calibration are reported in Section~\ref{sec:S14}.
+
+\begingroup\small\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{lrrrrr}
+\caption{\textbf{Drug share of the drug-plus-cell bootstrap variance} of each paired RMSE difference (\%), all 21 model pairs. In the cell-blind run all drugs are seen in training, and cell-line sampling dominates.}
+\label{tab:vardec}\\
+\toprule
+Comparison & Strict R1 & Strict R2 & Strict R3 & Scaffold & Cell-blind \\
+\midrule
+\endfirsthead
+\toprule
+Comparison & Strict R1 & Strict R2 & Strict R3 & Scaffold & Cell-blind \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Global mean vs Ridge & 98.5 & 97.9 & 98.9 & 99.8 & 88.1 \\
+Global mean vs XGBoost & 98.6 & 98.6 & 97.8 & 99.8 & 92.3 \\
+Global mean vs GCNPath & 98.1 & 98.2 & 95.3 & 99.8 & 81.4 \\
+Global mean vs DeepFusionCDR & 98.2 & 99.0 & 98.2 & 99.9 & 76.3 \\
+Global mean vs HypergraphCDR & 99.0 & 97.5 & 98.4 & 99.9 & 89.1 \\
+Global mean vs PPG-DRN & 98.8 & 95.8 & 96.5 & 99.8 & 83.8 \\
+Ridge vs XGBoost & 98.7 & 97.5 & 99.5 & 99.8 & 6.4 \\
+Ridge vs GCNPath & 98.8 & 96.5 & 98.8 & 99.9 & 9.0 \\
+Ridge vs DeepFusionCDR & 99.3 & 98.3 & 98.9 & 100.0 & 7.4 \\
+Ridge vs HypergraphCDR & 99.5 & 96.0 & 99.1 & 100.0 & 15.5 \\
+Ridge vs PPG-DRN & 99.2 & 94.0 & 98.1 & 99.9 & 6.6 \\
+XGBoost vs GCNPath & 98.8 & 97.2 & 97.8 & 99.9 & 7.1 \\
+XGBoost vs DeepFusionCDR & 99.1 & 99.1 & 98.5 & 100.0 & 3.3 \\
+XGBoost vs HypergraphCDR & 99.6 & 96.5 & 98.7 & 100.0 & 11.2 \\
+XGBoost vs PPG-DRN & 99.3 & 94.8 & 95.7 & 99.9 & 10.7 \\
+GCNPath vs DeepFusionCDR & 98.9 & 96.7 & 96.9 & 99.9 & 2.5 \\
+GCNPath vs HypergraphCDR & 99.5 & 96.7 & 98.8 & 100.0 & 6.1 \\
+GCNPath vs PPG-DRN & 97.8 & 93.3 & 94.5 & 99.9 & 14.8 \\
+DeepFusionCDR vs HypergraphCDR & 99.3 & 97.1 & 95.3 & 99.9 & 2.9 \\
+DeepFusionCDR vs PPG-DRN & 98.8 & 95.1 & 95.5 & 99.9 & 5.6 \\
+HypergraphCDR vs PPG-DRN & 99.3 & 92.8 & 96.7 & 100.0 & 14.4 \\
+\end{longtable}
+\endgroup
+
+\begingroup\small\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{lrrrrrrr}
+\caption{\textbf{Per-replicate estimand: observed RMSE difference ($\Delta$, ln\,\textmu M; first minus second model) and minimum detectable difference (MDE) in each strict replicate} (21 test drugs $\times$ 72 cell lines). The last column is the median over replicates of the projected MDE with 215 test drugs (extrapolation).}
+\label{tab:mde}\\
+\toprule
+Comparison & $\Delta$ R1 & MDE R1 & $\Delta$ R2 & MDE R2 & $\Delta$ R3 & MDE R3 & MDE, 215 drugs \\
+\midrule
+\endfirsthead
+\toprule
+Comparison & $\Delta$ R1 & MDE R1 & $\Delta$ R2 & MDE R2 & $\Delta$ R3 & MDE R3 & MDE, 215 drugs \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Global mean vs Ridge & +0.173 & 0.81 & +0.177 & 1.20 & -0.415 & 0.88 & 0.30 \\
+Global mean vs XGBoost & +0.467 & 0.94 & +0.239 & 1.04 & -0.388 & 0.64 & 0.30 \\
+Global mean vs GCNPath & +0.639 & 1.12 & +0.365 & 1.24 & -0.189 & 0.49 & 0.38 \\
+Global mean vs DeepFusionCDR & +0.474 & 1.08 & -0.242 & 1.40 & -0.475 & 0.87 & 0.37 \\
+Global mean vs HypergraphCDR & +0.308 & 1.55 & +0.224 & 1.21 & -0.938 & 1.11 & 0.42 \\
+Global mean vs PPG-DRN & +0.727 & 1.18 & +0.374 & 1.05 & -0.400 & 0.65 & 0.39 \\
+Ridge vs XGBoost & +0.294 & 0.50 & +0.062 & 0.81 & +0.027 & 1.00 & 0.29 \\
+Ridge vs GCNPath & +0.466 & 0.98 & +0.188 & 0.50 & +0.226 & 0.71 & 0.25 \\
+Ridge vs DeepFusionCDR & +0.302 & 1.16 & -0.419 & 1.00 & -0.060 & 0.91 & 0.34 \\
+Ridge vs HypergraphCDR & +0.136 & 1.74 & +0.047 & 0.65 & -0.523 & 1.02 & 0.35 \\
+Ridge vs PPG-DRN & +0.555 & 1.14 & +0.198 & 0.55 & +0.015 & 0.94 & 0.32 \\
+XGBoost vs GCNPath & +0.172 & 0.74 & +0.126 & 0.81 & +0.199 & 0.70 & 0.25 \\
+XGBoost vs DeepFusionCDR & +0.007 & 0.95 & -0.481 & 0.93 & -0.087 & 0.96 & 0.31 \\
+XGBoost vs HypergraphCDR & -0.159 & 1.50 & -0.014 & 0.88 & -0.550 & 1.24 & 0.41 \\
+XGBoost vs PPG-DRN & +0.261 & 0.85 & +0.136 & 0.85 & -0.012 & 0.66 & 0.28 \\
+GCNPath vs DeepFusionCDR & -0.165 & 0.89 & -0.607 & 0.78 & -0.286 & 0.77 & 0.27 \\
+GCNPath vs HypergraphCDR & -0.331 & 1.34 & -0.141 & 0.59 & -0.748 & 0.97 & 0.32 \\
+GCNPath vs PPG-DRN & +0.088 & 0.54 & +0.010 & 0.54 & -0.211 & 0.59 & 0.21 \\
+DeepFusionCDR vs HypergraphCDR & -0.166 & 1.21 & +0.466 & 0.87 & -0.463 & 0.59 & 0.30 \\
+DeepFusionCDR vs PPG-DRN & +0.253 & 0.96 & +0.617 & 0.83 & +0.075 & 0.59 & 0.30 \\
+HypergraphCDR vs PPG-DRN & +0.419 & 1.07 & +0.150 & 0.55 & +0.538 & 0.87 & 0.29 \\
+\end{longtable}
+\endgroup
+
+\begingroup\small\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{lrcrrr}
+\caption{\textbf{Strict-mean estimand} (mean over the three strict replicates; 58 distinct test drugs, 195 distinct cell lines). CI and unadjusted bootstrap $P$ from joint resampling of the union of drugs and cell lines; MDE from independent per-replicate resampling (as in the main inference tables) and from joint resampling.}
+\label{tab:reqdrugs}\\
+\toprule
+Comparison & $\Delta$ & 95\% CI (joint) & $P$ & MDE (independent) & MDE (joint) \\
+\midrule
+\endfirsthead
+\toprule
+Comparison & $\Delta$ & 95\% CI (joint) & $P$ & MDE (independent) & MDE (joint) \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Global mean vs Ridge & -0.022 & [-0.441, 0.447] & 0.933 & 0.57 & 0.62 \\
+Global mean vs XGBoost & +0.106 & [-0.256, 0.483] & 0.563 & 0.51 & 0.53 \\
+Global mean vs GCNPath & +0.272 & [-0.180, 0.726] & 0.264 & 0.59 & 0.66 \\
+Global mean vs DeepFusionCDR & -0.081 & [-0.553, 0.454] & 0.774 & 0.65 & 0.72 \\
+Global mean vs HypergraphCDR & -0.135 & [-0.652, 0.485] & 0.670 & 0.76 & 0.81 \\
+Global mean vs PPG-DRN & +0.234 & [-0.198, 0.663] & 0.279 & 0.57 & 0.61 \\
+Ridge vs XGBoost & +0.128 & [-0.195, 0.435] & 0.435 & 0.46 & 0.46 \\
+Ridge vs GCNPath & +0.293 & [-0.022, 0.606] & 0.066 & 0.43 & 0.45 \\
+Ridge vs DeepFusionCDR & -0.059 & [-0.464, 0.385] & 0.825 & 0.58 & 0.62 \\
+Ridge vs HypergraphCDR & -0.113 & [-0.597, 0.429] & 0.704 & 0.70 & 0.73 \\
+Ridge vs PPG-DRN & +0.256 & [-0.085, 0.641] & 0.162 & 0.52 & 0.53 \\
+XGBoost vs GCNPath & +0.166 & [-0.136, 0.479] & 0.337 & 0.42 & 0.45 \\
+XGBoost vs DeepFusionCDR & -0.187 & [-0.582, 0.211] & 0.399 & 0.53 & 0.57 \\
+XGBoost vs HypergraphCDR & -0.241 & [-0.740, 0.298] & 0.411 & 0.71 & 0.75 \\
+XGBoost vs PPG-DRN & +0.128 & [-0.217, 0.476] & 0.484 & 0.45 & 0.49 \\
+GCNPath vs DeepFusionCDR & -0.353 & [-0.687, 0.025] & 0.075 & 0.45 & 0.51 \\
+GCNPath vs HypergraphCDR & -0.407 & [-0.809, 0.075] & 0.091 & 0.59 & 0.62 \\
+GCNPath vs PPG-DRN & -0.038 & [-0.273, 0.217] & 0.779 & 0.32 & 0.36 \\
+DeepFusionCDR vs HypergraphCDR & -0.054 & [-0.455, 0.391] & 0.814 & 0.54 & 0.60 \\
+DeepFusionCDR vs PPG-DRN & +0.315 & [-0.073, 0.653] & 0.107 & 0.46 & 0.52 \\
+HypergraphCDR vs PPG-DRN & +0.369 & [0.013, 0.689] & 0.038 & 0.49 & 0.49 \\
+\end{longtable}
+\endgroup

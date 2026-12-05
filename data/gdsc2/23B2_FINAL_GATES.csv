@@ -1,0 +1,16 @@
+gate,pass
+STEP23A final source interface remains PASS,True
+STEP23B1 dry-run remains PASS,True
+Ridge alpha frozen at 0.1 from STRICT-R1 validation,True
+All 15 mandatory setting×replicate runs executed,True
+Exactly 75 model-level test results produced,True
+All five required classical/statistical models present,True
+"Exactly scaffold-blind, cell-blind, strict-double-blind evaluated",True
+Every model has all five frozen replicates per setting,True
+All strict-double-blind pair counts reproduce frozen capacities,True
+Core RMSE/MAE/R2 values are finite,True
+"All 141,880 held-out test prediction rows retained for later paired statistics",True
+No hyperparameter re-tuning performed after B1,True
+No test labels used in preprocessing or fitting,True
+External ChEMBL labels were not accessed,True
+Frozen source splits were not regenerated,True

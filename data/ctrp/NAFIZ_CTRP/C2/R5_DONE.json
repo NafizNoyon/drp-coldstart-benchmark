@@ -1,0 +1,46 @@
+{
+  "replicate": 5,
+  "AUC": {
+    "val_rmse": {
+      "GLOBAL_MEAN": 0.17987065592652196,
+      "RIDGE": 0.18457564953696876,
+      "XGB_FIXED": 0.17594059303709536,
+      "XGB_TUNED": 0.17394626742837146
+    },
+    "n_train": 101720,
+    "n_val": 3038,
+    "train_mean": 0.8765212389514256,
+    "train_sd": 0.17714554380226347,
+    "tuned_best": {
+      "max_depth": 6,
+      "min_child_weight": 10,
+      "colsample_bytree": 0.8,
+      "best_iteration": 49,
+      "VAL_RMSE": 0.17394626742837146
+    }
+  },
+  "LN_IC50": {
+    "val_rmse": {
+      "GLOBAL_MEAN": 2.482114239981991,
+      "RIDGE": 2.7674470645819884,
+      "XGB_FIXED": 2.6585576750484594
+    },
+    "n_train": 59150,
+    "n_val": 1895,
+    "train_mean": -11.856564988991629,
+    "train_sd": 2.533889138628022
+  },
+  "AUC_CTRP": {
+    "val_rmse": {
+      "GLOBAL_MEAN": 2.55307549428804,
+      "RIDGE": 2.6318156296956263,
+      "XGB_FIXED": 2.537369480495189
+    },
+    "n_train": 101130,
+    "n_val": 3017,
+    "train_mean": 12.929479066548007,
+    "train_sd": 2.538926225703906
+  },
+  "pred_sha256": "4b2d7f8662cc6ca2179c74c05b900b5acdee1481da9221982125cc1b24980442",
+  "seconds": 150
+}

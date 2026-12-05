@@ -1,0 +1,75 @@
+%% ---------------------------------------------------------------------
+\section{Bootstrap calibration and drug-level ranking (post hoc)}
+\label{sec:S14}
+\textbf{Calibration.} With 21 drug clusters, percentile intervals from a cluster bootstrap may be too narrow. We simulated test sets of 21 drugs $\times$ 72 cell lines with the density of each strict replicate. The errors of two models were written as $e_A=c+s$ and $e_B=c-s$, where the common part $c$ and the model-specific part $s$ each had an intercept, a drug effect, a cell-line effect and a residual, with standard deviations fitted to the errors of \ppg\ and XGBoost in that replicate by an additive two-way decomposition. Under the null hypothesis the drug effects of $c$ and $s$ were independent and $s$ had mean zero, so that the population RMSE difference was exactly zero; one null scenario used heavy-tailed drug effects ($t_4$). Non-null scenarios kept the fitted intercepts and correlated the drug effects of $c$ and $s$ ($\rho=0.3, 0.6$); the population difference was computed analytically. Each scenario used 2,000 simulated test sets and $B=1000$ bootstrap replicates (seed 20261205). We compared the percentile interval with a $t$ interval, $\hat\Delta\pm t_{0.975,\,20}\,\widehat{\mathrm{SE}}$.
+
+\begingroup\small\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{llrrrrrr}
+\caption{\textbf{Simulated calibration of the two-way cluster bootstrap with 21 drugs.} Coverage of 95\% intervals for the population RMSE difference and rejection rate (interval excluding zero; type I error under the null), for percentile (pct) and $t$ intervals, in percent. True $\Delta$: population RMSE difference. SE ratio: mean bootstrap SE divided by the standard deviation of the estimates across simulated test sets.}
+\label{tab:calib}\\
+\toprule
+Fitted on & Scenario & True $\Delta$ & Cov.\ pct & Cov.\ $t$ & Rej.\ pct & Rej.\ $t$ & SE ratio \\
+\midrule
+\endfirsthead
+\toprule
+Fitted on & Scenario & True $\Delta$ & Cov.\ pct & Cov.\ $t$ & Rej.\ pct & Rej.\ $t$ & SE ratio \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Strict R1 & null & 0.000 & 92.4 & 94.0 & 7.6 & 6.0 & 0.94 \\
+Strict R1 & null, $t_4$ drug effects & 0.000 & 91.1 & 94.3 & 8.8 & 5.7 & 0.87 \\
+Strict R1 & $\rho=$0.3 & 0.325 & 91.6 & 93.3 & 29.2 & 25.4 & 0.94 \\
+Strict R1 & $\rho=$0.6 & 0.669 & 89.6 & 91.5 & 82.3 & 79.5 & 0.90 \\
+Strict R2 & null & 0.000 & 92.9 & 94.5 & 7.1 & 5.5 & 0.96 \\
+Strict R2 & null, $t_4$ drug effects & 0.000 & 91.2 & 94.0 & 8.8 & 6.0 & 0.88 \\
+Strict R2 & $\rho=$0.3 & 0.593 & 91.5 & 92.9 & 47.6 & 42.1 & 0.92 \\
+Strict R2 & $\rho=$0.6 & 1.019 & 90.2 & 91.6 & 91.5 & 88.0 & 0.94 \\
+Strict R3 & null & 0.000 & 92.3 & 94.5 & 7.7 & 5.5 & 0.95 \\
+Strict R3 & null, $t_4$ drug effects & 0.000 & 92.5 & 95.5 & 7.5 & 4.5 & 0.88 \\
+Strict R3 & $\rho=$0.3 & 0.324 & 91.5 & 93.6 & 28.1 & 23.0 & 0.93 \\
+Strict R3 & $\rho=$0.6 & 0.683 & 91.1 & 92.8 & 81.3 & 75.8 & 0.95 \\
+\end{longtable}
+\endgroup
+
+\begingroup\small\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{llrcrr}
+\caption{\textbf{Paired differences in drug-level Spearman correlation} (ranking drugs by mean potency; \ppg\ minus each learned model; drug bootstrap, $B=2000$, seed 20261204; Holm correction within each run). Positive values favour \ppg.}
+\label{tab:dlscc}\\
+\toprule
+Run & Comparison & $\Delta$SCC & 95\% CI & $P$ & $P_{\mathrm{Holm}}$ \\
+\midrule
+\endfirsthead
+\toprule
+Run & Comparison & $\Delta$SCC & 95\% CI & $P$ & $P_{\mathrm{Holm}}$ \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Strict R1 & PPG-DRN $-$ Ridge & +0.422 & [0.021, 0.865] & 0.038 & 0.190 \\
+Strict R1 & PPG-DRN $-$ XGBoost & +0.109 & [-0.261, 0.466] & 0.534 & 1.000 \\
+Strict R1 & PPG-DRN $-$ GCNPath & +0.006 & [-0.247, 0.215] & 0.888 & 1.000 \\
+Strict R1 & PPG-DRN $-$ DeepFusionCDR & +0.123 & [-0.318, 0.610] & 0.587 & 1.000 \\
+Strict R1 & PPG-DRN $-$ HypergraphCDR & +0.109 & [-0.352, 0.601] & 0.675 & 1.000 \\
+Strict R2 & PPG-DRN $-$ Ridge & +0.062 & [-0.186, 0.348] & 0.664 & 1.000 \\
+Strict R2 & PPG-DRN $-$ XGBoost & +0.136 & [-0.183, 0.504] & 0.414 & 1.000 \\
+Strict R2 & PPG-DRN $-$ GCNPath & +0.000 & [-0.273, 0.304] & 0.954 & 1.000 \\
+Strict R2 & PPG-DRN $-$ DeepFusionCDR & +0.309 & [0.038, 0.664] & 0.021 & 0.105 \\
+Strict R2 & PPG-DRN $-$ HypergraphCDR & -0.061 & [-0.544, 0.393] & 0.821 & 1.000 \\
+Strict R3 & PPG-DRN $-$ Ridge & -0.226 & [-0.711, 0.260] & 0.399 & 1.000 \\
+Strict R3 & PPG-DRN $-$ XGBoost & +0.134 & [-0.364, 0.663] & 0.562 & 1.000 \\
+Strict R3 & PPG-DRN $-$ GCNPath & -0.064 & [-0.561, 0.399] & 0.894 & 1.000 \\
+Strict R3 & PPG-DRN $-$ DeepFusionCDR & -0.196 & [-0.596, 0.175] & 0.335 & 1.000 \\
+Strict R3 & PPG-DRN $-$ HypergraphCDR & -0.214 & [-0.740, 0.268] & 0.463 & 1.000 \\
+Scaffold & PPG-DRN $-$ Ridge & +0.443 & [0.017, 0.866] & 0.042 & 0.210 \\
+Scaffold & PPG-DRN $-$ XGBoost & +0.242 & [-0.003, 0.574] & 0.056 & 0.224 \\
+Scaffold & PPG-DRN $-$ GCNPath & +0.057 & [-0.175, 0.278] & 0.614 & 0.932 \\
+Scaffold & PPG-DRN $-$ DeepFusionCDR & +0.416 & [-0.111, 0.987] & 0.117 & 0.351 \\
+Scaffold & PPG-DRN $-$ HypergraphCDR & +0.192 & [-0.299, 0.695] & 0.466 & 0.932 \\
+Cell-blind & PPG-DRN $-$ Ridge & -0.012 & [-0.020, -0.007] & 0.001 & 0.003 \\
+Cell-blind & PPG-DRN $-$ XGBoost & -0.008 & [-0.016, -0.001] & 0.021 & 0.084 \\
+Cell-blind & PPG-DRN $-$ GCNPath & -0.006 & [-0.014, -0.000] & 0.042 & 0.126 \\
+Cell-blind & PPG-DRN $-$ DeepFusionCDR & -0.005 & [-0.013, 0.002] & 0.190 & 0.380 \\
+Cell-blind & PPG-DRN $-$ HypergraphCDR & -0.004 & [-0.013, 0.004] & 0.278 & 0.380 \\
+\end{longtable}
+\endgroup

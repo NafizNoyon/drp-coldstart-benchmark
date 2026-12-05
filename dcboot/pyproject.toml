@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dcboot"
+version = "0.2.0"
+description = "Drug- and cell-clustered bootstrap, Holm correction and power analysis for drug response prediction benchmarks"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Md Nafiz Akondo"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "pandas>=1.4", "scipy>=1.8"]
+
+[project.scripts]
+dcboot = "dcboot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

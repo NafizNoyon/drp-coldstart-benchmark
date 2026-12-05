@@ -1,0 +1,28 @@
+
+STEP 12 MANUSCRIPT METHOD NOTE
+==============================
+
+The primary response endpoint was the released GDSC2 LN_IC50 value.
+
+Only compounds with strict cross-source chemical identity and
+validated graph representations were admitted to the primary drug
+universe.
+
+The released response values were retained without clipping,
+winsorization, or additional logarithmic transformation.
+
+To characterize potential extrapolation of fitted IC50 values beyond
+the experimentally tested concentration interval, each observation
+was compared with the released MIN_CONC and MAX_CONC fields on the
+same logarithmic scale.
+
+Observations outside the tested concentration interval were not
+silently removed from the primary analysis. Instead, they were
+explicitly flagged and a prespecified within-range sensitivity cohort
+was frozen for robustness evaluation.
+
+The GDSC RMSE field was interpreted only as curve-fitting quality
+metadata and was not used as predictive-model performance or as a
+primary sample-exclusion criterion.
+
+AUC and Z-score fields were retained only as auxiliary assay metadata.

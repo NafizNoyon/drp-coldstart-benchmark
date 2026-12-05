@@ -1,0 +1,12 @@
+gate,pass
+Authoritative GDSC2 dimensions and IDs,True
+No duplicate GDSC2 drug-cell pairs,True
+LN_IC50 complete and finite,True
+All released concentration ranges valid/positive,True
+Primary cohort contains exactly 224 strict-identity drugs,True
+"Primary strict response reproduces STEP11 188,968 rows",True
+Primary response has one row per drug-cell pair,True
+Primary target is unchanged released LN_IC50,True
+Every primary row receives assay-range status,True
+Within-range sensitivity cohort valid,True
+8 connectivity-only drugs excluded from primary training universe,True

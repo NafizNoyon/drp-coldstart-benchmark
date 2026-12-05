@@ -1,0 +1,9 @@
+{
+  "seed": 20261204,
+  "B": 2000,
+  "grid_B": 1000,
+  "distinct_strict_test_drugs": 58,
+  "distinct_strict_test_cells": 195,
+  "joint_draws_with_empty_replicate": 0,
+  "runtime_s": 32
+}

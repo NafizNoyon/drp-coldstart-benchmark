@@ -1,0 +1,3 @@
+role,path,sha256
+STEP11_STRUCTURE_SCAFFOLD_MASTER,/kaggle/working/step11_scaffold_graph_eligibility_freeze/tables/11_STRUCTURE_SCAFFOLD_MASTER.csv,b33574682632f8ca6f14c3e5222dc1b2c5e19103bc10106dc652a9454466b1bc
+GDSC2_RESPONSE,/kaggle/input/datasets/samiraalipour/genomics-of-drug-sensitivity-in-cancer-gdsc/GDSC2-dataset.csv,5eaaedf75c41365a61e15dc00318e2e8cd9c84dd41ff37ed57f2c37f732b2209

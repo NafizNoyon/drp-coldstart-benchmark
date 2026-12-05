@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or the dcboot package, please cite the article and this archive."
+title: "drp-coldstart-benchmark: code, locked predictions and dcboot for a cold-start drug response prediction benchmark"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+authors:
+  - family-names: Akondo
+    given-names: Md Nafiz
+    orcid: "https://orcid.org/0009-0007-7956-4173"
+    affiliation: "American International University-Bangladesh"
+repository-code: "https://github.com/NafizNoyon/drp-coldstart-benchmark"
+keywords:
+  - drug response prediction
+  - cold-start evaluation
+  - cluster bootstrap
+  - statistical power
+  - GDSC2
+  - CTRPv2

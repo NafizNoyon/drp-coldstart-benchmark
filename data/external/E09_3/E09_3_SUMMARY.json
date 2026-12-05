@@ -1,0 +1,20 @@
+{
+  "stage": "E09-3",
+  "label": "POST-HOC EXPLORATORY; locked E09-2 primary result unchanged",
+  "label_shift": {
+    "ext_below_source_q01": 0.025619636343604535,
+    "ext_above_source_q99": 0.0,
+    "ext_above_ln_uM_5": 7.869647164369385e-06,
+    "source_above_ln_uM_5": 0.2046393202374432
+  },
+  "gates": {
+    "EVALUATED_PAIRS_SHA_MATCHES_E09_2": true,
+    "EXTERNAL_GRAPHS_SHA_MATCHES_LOCK": true,
+    "SOURCE_215_FP": true,
+    "EXT_FP_ROW_IDENTITY_MATCHES_PAIRS": true
+  },
+  "inputs": {
+    "evaluated_pairs_sha256": "9f1d6347090c28753eb6b9ce43cca280bd3d72ad0558cab6c704ea509c00ddd8",
+    "external_graphs_sha256": "4cfee19dc99b633b9067f90680b139fe5e073e8b353691355e9bf16315f952fd"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "external_labels_accessed": false,
+  "final_step23b2_pass": true,
+  "n_metric_rows": 75,
+  "n_prediction_rows": 141880,
+  "n_setting_replicate_runs": 15,
+  "next_step": "STEP23C_DEEP_BASELINE_DRY_RUNS",
+  "stage": "STEP23B2",
+  "status": "FULL_CLASSICAL_BASELINES_COMPLETE"
+}

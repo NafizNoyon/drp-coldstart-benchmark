@@ -1,0 +1,37 @@
+{
+  "timestamp_utc": "2026-10-03T06:41:10.922364+00:00",
+  "input": {
+    "step11_structure_master": "/kaggle/working/step11_scaffold_graph_eligibility_freeze/tables/11_STRUCTURE_SCAFFOLD_MASTER.csv",
+    "gdsc2_response": "/kaggle/input/datasets/samiraalipour/genomics-of-drug-sensitivity-in-cancer-gdsc/GDSC2-dataset.csv"
+  },
+  "primary_response": {
+    "strict_identity_drugs": 224,
+    "response_rows": 188968,
+    "cell_lines": 969,
+    "unique_pairs": 188968
+  },
+  "secondary_nonprimary": {
+    "connectivity_only_drugs": 8,
+    "response_rows": 6719
+  },
+  "assay_range": {
+    "within_range_rows": 55431,
+    "below_min_rows": 733,
+    "above_max_rows": 132804,
+    "invalid_range_rows": 0
+  },
+  "policy": {
+    "primary_drug_universe": "224 strict cross-source identity + graph-ready STEP11 drugs",
+    "secondary_structural_universe": "8 connectivity-only drugs retained only for scaffold/sensitivity analyses; not part of primary graph-model training",
+    "primary_target": "GDSC2 released LN_IC50",
+    "target_interpretation": "natural logarithm of fitted IC50; no second logarithm",
+    "primary_target_preprocessing": "No clipping, no winsorization, no global rescaling",
+    "assay_range_policy": "All finite released LN_IC50 values retained in primary analysis. Fitted values outside released MIN_CONC/MAX_CONC are flagged as assay-range extrapolations and evaluated in a separate within-range sensitivity analysis.",
+    "curve_fit_rmse_policy": "GDSC RMSE is treated only as assay-curve-fit quality metadata. It is not used for primary inclusion/exclusion and is not the model RMSE.",
+    "auc_policy": "AUC retained as auxiliary assay metadata; not the primary target.",
+    "z_score_policy": "Z_SCORE retained as auxiliary released metadata; not used for target definition or primary filtering.",
+    "duplicate_policy": "Authoritative GDSC2 drug-cell pairs must remain unique. Future cross-dataset duplicates will be handled only after canonical drug/cell identity freeze.",
+    "split_dependency": "No train/validation/test decisions are made in STEP12."
+  },
+  "FINAL_STEP12_SCIENTIFIC_PASS": true
+}

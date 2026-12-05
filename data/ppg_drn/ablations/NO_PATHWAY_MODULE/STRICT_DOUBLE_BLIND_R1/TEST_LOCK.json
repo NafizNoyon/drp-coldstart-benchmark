@@ -1,0 +1,11 @@
+{
+  "ablation": "NO_PATHWAY_MODULE",
+  "run": "STRICT_DOUBLE_BLIND_R1",
+  "seed": 5101,
+  "best_checkpoint_locked": true,
+  "best_epoch": 1,
+  "best_val_rmse": 2.3315731970954827,
+  "best_checkpoint_sha256": "878e76254a2828f3f8030f66b4fab7b0f25d68d6bf6014d195177d41b0cb0bc3",
+  "selection": "validation RMSE only",
+  "locked_utc": "2026-11-01T09:55:13Z"
+}

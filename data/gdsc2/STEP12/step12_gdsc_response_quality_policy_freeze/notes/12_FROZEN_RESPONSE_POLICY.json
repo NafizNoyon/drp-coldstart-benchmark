@@ -1,0 +1,13 @@
+{
+  "primary_drug_universe": "224 strict cross-source identity + graph-ready STEP11 drugs",
+  "secondary_structural_universe": "8 connectivity-only drugs retained only for scaffold/sensitivity analyses; not part of primary graph-model training",
+  "primary_target": "GDSC2 released LN_IC50",
+  "target_interpretation": "natural logarithm of fitted IC50; no second logarithm",
+  "primary_target_preprocessing": "No clipping, no winsorization, no global rescaling",
+  "assay_range_policy": "All finite released LN_IC50 values retained in primary analysis. Fitted values outside released MIN_CONC/MAX_CONC are flagged as assay-range extrapolations and evaluated in a separate within-range sensitivity analysis.",
+  "curve_fit_rmse_policy": "GDSC RMSE is treated only as assay-curve-fit quality metadata. It is not used for primary inclusion/exclusion and is not the model RMSE.",
+  "auc_policy": "AUC retained as auxiliary assay metadata; not the primary target.",
+  "z_score_policy": "Z_SCORE retained as auxiliary released metadata; not used for target definition or primary filtering.",
+  "duplicate_policy": "Authoritative GDSC2 drug-cell pairs must remain unique. Future cross-dataset duplicates will be handled only after canonical drug/cell identity freeze.",
+  "split_dependency": "No train/validation/test decisions are made in STEP12."
+}

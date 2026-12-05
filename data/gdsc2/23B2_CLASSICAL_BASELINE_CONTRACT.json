@@ -1,0 +1,29 @@
+{
+  "drug_features": "Morgan radius=2, 1024 bits, chirality=True; frozen full-key parent structure",
+  "external_labels_accessed": false,
+  "hyperparameters_retuned": false,
+  "models": [
+    "GLOBAL_MEAN",
+    "DRUG_MEAN",
+    "CELL_MEAN",
+    "RIDGE",
+    "XGBOOST"
+  ],
+  "random_pair_evaluation": false,
+  "replicates": 5,
+  "ridge_alpha": 0.1,
+  "sample_features": "train-cell-only PCA48 expression + PCA48 damaging + PCA48 CNV + 2 CNV missingness summaries",
+  "settings": [
+    "SCAFFOLD_DRUG_BLIND",
+    "CELL_BLIND",
+    "STRICT_DOUBLE_BLIND"
+  ],
+  "stage": "STEP23B2",
+  "xgboost": {
+    "colsample_bytree": 0.8,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "n_estimators": 250,
+    "subsample": 0.8
+  }
+}
