@@ -1,0 +1,78 @@
+{
+  "data": {
+    "c0_pairs_sha256": "03d54d15a9925a2b5243726dec2be98416e1199112e77c021438afcb6eb512be",
+    "source": "DrEval CTRPv2 (Zenodo record 23159774, CC BY 4.0)",
+    "unit": "(parent InChIKey, PATHWAY_CELL_ROW); replicate rows averaged"
+  },
+  "features": {
+    "cell": "identical to GDSC2 E09-1: PCA48 each of expression z, damaging fraction, CNV z (fit on all 713 cells, label-free, transductive) + CNV-profile flag + mean CNV coverage = 146",
+    "dim": 1170,
+    "drug": "Morgan r2 1024 bits, chirality (RDKit) from standardised parent SMILES",
+    "scaler": "StandardScaler fit on TRAIN pairs"
+  },
+  "inference": {
+    "B": 2000,
+    "MDE": "2.80 x bootstrap SE",
+    "bootstrap": "two-way drug x cell multinomial weights, paired across models",
+    "claim_rule": "Holm p < 0.05 AND 95% CI excludes 0",
+    "effect_scale": "also reported in units of TRAIN label SD",
+    "multiplicity": "Holm over the 6 model pairs per replicate and label",
+    "seed": 20261101
+  },
+  "labels": {
+    "primary": "AUC_curvecurator",
+    "secondary": "ln(IC50_curvecurator), finite pairs only, units as provided",
+    "sensitivity": "area_under_curve (CTRP native)"
+  },
+  "metrics": {
+    "others": [
+      "MAE",
+      "PCC",
+      "SCC",
+      "within-drug SCC",
+      "within-cell SCC",
+      "drug-level SCC"
+    ],
+    "primary": "RMSE"
+  },
+  "models": {
+    "GLOBAL_MEAN": "TRAIN label mean",
+    "RIDGE": "alpha 0.1",
+    "XGB_FIXED": "n_estimators 250, lr 0.05, max_depth 6, min_child_weight 1, subsample 0.8, colsample_bytree 0.8, lambda 1, alpha 0, hist, seed 1001 (same as GDSC2)",
+    "XGB_TUNED": "grid max_depth {4,6,8} x min_child_weight {1,10} x colsample_bytree {0.5,0.8}; lr 0.05, subsample 0.8, up to 2000 trees, early stopping 50 on VALIDATION RMSE; select by VALIDATION RMSE; refit not done (best iteration used)"
+  },
+  "power_law_test": {
+    "prediction": "SE(n drugs) = SE(21) * sqrt(21/n)",
+    "rule": "consistent if observed SE at 48 and 96 drugs lies within +-25% of the prediction, for the RIDGE vs XGB_FIXED RMSE difference, per replicate; reported for all pairs"
+  },
+  "purpose": "External replication of the GDSC2 cold-start benchmark and empirical test of the drug-count power law, classical models only",
+  "secondary_label_models": [
+    "GLOBAL_MEAN",
+    "RIDGE",
+    "XGB_FIXED"
+  ],
+  "split": {
+    "design": "strict double-blind: TRAIN = train drugs x train cells, VALIDATION = val drugs x val cells, TEST = test drugs x test cells, mixed pairs UNUSED",
+    "drug_grouping": "Bemis-Murcko scaffold (whole scaffold group in one partition)",
+    "eligibility": "held-out drugs: >=200 measured cells; held-out cells: >=100 measured drugs (measurement counts only, label-free); ineligible units always TRAIN",
+    "n_test_cells": 72,
+    "n_test_drugs": 96,
+    "n_val_cells": 72,
+    "n_val_drugs": 48,
+    "nested_test_drugs": [
+      21,
+      48,
+      96
+    ],
+    "replicates": 5,
+    "seeds": [
+      20261103,
+      20261104,
+      20261105,
+      20261106,
+      20261107
+    ]
+  },
+  "stage": "CTRP-C1",
+  "test_rule": "TEST labels read once, after all predictions are written and locked; no tuning on TEST"
+}

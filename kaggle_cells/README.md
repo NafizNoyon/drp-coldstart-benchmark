@@ -15,5 +15,9 @@ Each cell checks its inputs by SHA-256 and refuses to overwrite a locked output.
 | | `E11_0`, `E11_0B` | matched prediction file for all seven models and its inventory |
 | `ctrp/` | `C0b`, `C1`, `C2`, `C3` | CTRPv2 replication: identifier mapping, protocol and splits (hashed before labels), training and prediction lock, single test read |
 
+Note on `C3`: the archived file has one line, added after the run, that skips the global-mean pairs in the variance
+decomposition for the two secondary labels. The archived outputs were produced without it, and `analysis/ctrp/c3_reproduce.py`
+omits it so that the re-run matches them exactly.
+
 Not included yet: the CTRPv2 cell `C0a` (download and first mapping) and the cells of the earlier GDSC2 steps (cohort, feature
 freeze, splits, classical baselines, GCNPath and DeepFusionCDR). Their outputs are archived in `data/` and dated in Table S35.

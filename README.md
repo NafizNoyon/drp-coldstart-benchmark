@@ -15,10 +15,10 @@ from the small number of unseen drugs. The findings are replicated on CTRPv2 and
 git clone https://github.com/NafizNoyon/drp-coldstart-benchmark.git
 cd drp-coldstart-benchmark
 python -m pip install -r requirements.txt
-bash reproduce.sh            # about 10 min on 2 CPU cores
+bash reproduce.sh            # about 10 min on 2 CPU cores, plus a one-off 520 MB download of CTRPv2 from Zenodo
 ```
 
-`reproduce.sh` does six things, in order:
+`reproduce.sh` does eight things, in order:
 
 1. checks the SHA-256 hash of every archived input file (`MANIFEST_SHA256.txt`);
 2. installs `dcboot` and runs its tests, one of which reproduces the published strict-mean interval
@@ -28,8 +28,18 @@ bash reproduce.sh            # about 10 min on 2 CPU cores
 4. runs the Review 1 analyses (`analysis/review1`): per-replicate and joint strict-mean comparisons, variance decomposition,
    minimum detectable differences, drugs needed, the bootstrap calibration simulation and the 288-cell sensitivity check,
    then compares every regenerated table with the archived copy in `expected/` (relative tolerance 1e-9);
-5. redraws Figures 1, 4 and the CTRPv2 replication figure;
-6. stops with a non-zero exit code if any check fails.
+5. downloads the public CTRPv2 responses (DrEval release, Zenodo 10.5281/zenodo.23159774), checks their SHA-256 against the
+   value recorded before the replication, re-evaluates the five locked CTRPv2 prediction files (`analysis/ctrp`) and compares
+   the result tables with the archived ones;
+6. re-runs the remaining post hoc analyses (`analysis/posthoc`): within-assay-range sensitivity, ranking granularity and the
+   selected-epoch analysis, plus the pathway consensus and drug case studies when `E10_DIR` points to the unzipped
+   integrated-gradients archive (`NAFIZ_E10_EXPLAINABILITY.zip`, attached to the GitHub release), and compares every table
+   with the archived copy;
+7. redraws Figures 1, 4 and the CTRPv2 replication figure;
+8. stops with a non-zero exit code if any check fails.
+
+Faithfulness and stability of the explanations (Tables S22-S23) and the ChEMBL 33 external audit (Tables S17-S21) were
+computed in the Kaggle cells `E10` and `E09_*`; their outputs are archived and are not recomputed.
 
 Model training and test-set evaluation ran once on Kaggle and are not repeated: GPU training is not bitwise reproducible, and
 re-reading the test labels would break the single-read design. All analyses start from the archived, hash-checked predictions.
@@ -41,10 +51,12 @@ dcboot/            Python package: two-way cluster bootstrap, Holm correction, p
 analysis/
   e11_main/        main bootstrap and paired comparisons (protocol.json: B = 2000, seed 20261101)
   review1/         power, variance decomposition, calibration simulation; expected/ holds the archived outputs
+  ctrp/            CTRPv2 replication: re-evaluation of the locked predictions (same code as the Kaggle cell C3)
+  posthoc/         within-range, ranking granularity, selected epochs, pathway consensus and drug case studies
   figures/         figure scripts and shared style
 kaggle_cells/      the cells that produced the frozen data, locked models and predictions (see kaggle_cells/README.md)
 data/              archived predictions and audit tables (see data/README.md)
-tools/             output comparison used by reproduce.sh
+tools/             output comparison and the CTRPv2 download used by reproduce.sh
 ```
 
 ## dcboot

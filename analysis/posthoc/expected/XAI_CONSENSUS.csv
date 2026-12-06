@@ -1,0 +1,26 @@
+PATHWAY_MATRIX_INDEX,SR1,SR2,SR3,Scaffold,Cell,MEDIAN,RUNS_TOP5,PATHWAY
+82,12,128,13,5,1,12,4,Methionine salvage pathway
+1243,8,4,29,58,20,20,5,MET Receptor Activation
+818,7,31,21,49,12,21,5,DCC mediated attractive signaling
+1438,21,12,98,16,27,21,5,Signaling by MST1
+1638,2,103,22,9,42,22,5,Activated NTRK2 signals through FYN
+1378,24,27,76,259,3,27,4,mRNA Editing
+65,5,786,35,167,8,35,3,Fertilization
+1695,37,310,155,27,22,37,3,Regulation of FOXO transcriptional activity by acetylation
+1475,39,45,242,12,162,45,3,InlA-mediated entry of Listeria monocytogenes into host cells
+1545,29,136,51,7,46,46,4,VLDL clearance
+1469,46,316,17,59,49,49,4,MET interacts with TNS proteins
+321,2088,51,11,42,1187,51,3,Phosphorylation of Emi1
+1686,956,7,455,50,52,52,3,Chaperone Mediated Autophagy
+428,30,54,38,103,136,54,4,PI3K events in ERBB2 signaling
+827,55,36,300,84,14,55,4,Tight junction interactions
+1497,22,614,55,238,37,55,3,RUNX1 regulates transcription of genes involved in differentiation of myeloid cells
+830,58,250,229,6,35,58,3,Nectin/Necl  trans heterodimerization
+101,4,71,64,66,23,64,5,Acrosome Reaction and Sperm:Oocyte Membrane Binding
+1470,417,35,65,24,95,65,4,MET activates RAP1 and RAC1
+697,162,25,66,18,135,66,3,p130Cas linkage to MAPK signaling for integrins
+1689,237,366,44,67,55,67,3,(not in any top-30 list)
+2102,32,697,1086,62,67,67,3,(not in any top-30 list)
+1369,38,72,338,310,9,72,3,Ketone body metabolism
+1730,72,901,20,470,76,76,3,Signaling by MAPK mutants
+1030,53,18,1648,158,77,77,3,IkBA variant leads to EDA-ID

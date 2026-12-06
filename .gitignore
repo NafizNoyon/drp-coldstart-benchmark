@@ -6,3 +6,4 @@ __pycache__/
 analysis/**/out/
 analysis/figures/data/
 .DS_Store
+data_raw/

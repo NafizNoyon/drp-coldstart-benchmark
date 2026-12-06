@@ -1,0 +1,28 @@
+{
+  "stage": "CTRP-C0b",
+  "resp_file": "/kaggle/working/NAFIZ_CTRP/raw/CTRPv2/CTRPv2/CTRPv2.csv",
+  "resp_sha256": "14488de3ecff0a7499eddbc10d22cdec389549c8506a93516a547e619f90b412",
+  "pairs_23A_sha256": "e1d5c6ea449c068e8ddc2159eed0fe0f319bf2811c095665423b3c9448fbbb36",
+  "cvcl_source": "18B column CANONICAL_CELL_ID",
+  "primary_label": "AUC_curvecurator",
+  "secondary_label": "ln(IC50_curvecurator)",
+  "steps": {
+    "rows_with_smiles": 333389,
+    "rows_cell_in_713": 213136,
+    "rows_finite_AUC": 213136,
+    "unique_pairs": 207645
+  },
+  "n_drugs": 466,
+  "n_cells": 564,
+  "n_scaffolds": 430,
+  "n_pairs": 207645,
+  "pairs_sha256": "03d54d15a9925a2b5243726dec2be98416e1199112e77c021438afcb6eb512be",
+  "gates": {
+    "GDSC2_215_DRUGS": true,
+    "CELLS_713": true,
+    "CVCL_UNIQUE": true,
+    "NO_LABEL_VALUES_SAVED": true,
+    "ENOUGH_DRUGS_FOR_96_TEST": true,
+    "ENOUGH_CELLS": true
+  }
+}

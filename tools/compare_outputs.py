@@ -1,15 +1,17 @@
 """Compare regenerated CSV/JSON/TeX outputs with the archived copies in an `expected/` folder.
 
 Numbers must agree to 1e-9 (relative); runtime fields in JSON summaries are ignored.
-Usage: python tools/compare_outputs.py <out_dir> <expected_dir>
+Usage: python tools/compare_outputs.py <out_dir> <expected_dir> [prefix of expected files to skip]
 """
 import json, sys
 from pathlib import Path
 import numpy as np, pandas as pd
 
 out, exp = Path(sys.argv[1]), Path(sys.argv[2])
+skip = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] else None
 bad = 0
 for e in sorted(exp.iterdir()):
+    if skip and e.name.startswith(skip): print(f"SKIPPED  {e.name}"); continue
     o = out / e.name
     if not o.exists():
         print(f"MISSING  {e.name}"); bad += 1; continue
@@ -19,8 +21,9 @@ for e in sorted(exp.iterdir()):
         if ok:
             for col in a.columns:
                 x, y = pd.to_numeric(a[col], errors="coerce"), pd.to_numeric(b[col], errors="coerce")
-                if x.notna().all() and y.notna().all():
-                    ok &= bool(np.allclose(x, y, rtol=1e-9, atol=1e-12))
+                num_a, num_b = x.notna() | (a[col].astype(str).isin(["", "nan", "NaN"])), y.notna() | (b[col].astype(str).isin(["", "nan", "NaN"]))
+                if num_a.all() and num_b.all() and (x.notna() | y.notna()).any():
+                    ok &= bool(np.allclose(x, y, rtol=1e-9, atol=1e-12, equal_nan=True))
                 else:
                     ok &= a[col].astype(str).equals(b[col].astype(str))
     elif e.suffix == ".json":

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code or the dcboot package, please cite the article and this archive."
 title: "drp-coldstart-benchmark: code, locked predictions and dcboot for a cold-start drug response prediction benchmark"
-version: 1.0.0
-date-released: 2026-12-04
+version: 1.0.1
+date-released: 2026-12-06
 license: MIT
 authors:
   - family-names: Akondo
