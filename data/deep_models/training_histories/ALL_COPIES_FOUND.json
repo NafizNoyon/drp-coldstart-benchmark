@@ -1,0 +1,617 @@
+[
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_MASTER_CONTINUATION_AFTER_DEEPFUSION/PREVIOUS_DEEPFUSION_5OF5_HANDOFF/F5/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "DEEPFUSIONCDR",
+    "split_guess": "UNKNOWN",
+    "rows": 19,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "validation_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "improved",
+      "stale_epochs",
+      "seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "d6d497ddd02ae1e8656c12192f9878f1b3acc92fe47b1d59431ac0c0442edc7c",
+    "bytes": 1749
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_MASTER_CONTINUATION_AFTER_DEEPFUSION/PREVIOUS_DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/F4/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "DEEPFUSIONCDR",
+    "split_guess": "UNKNOWN",
+    "rows": 13,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "validation_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "improved",
+      "stale_epochs",
+      "seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "0fa1a756382337762a2f94fc95c8b0394b2078ca32314eeec5fabd8d91deee26",
+    "bytes": 1205
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_MASTER_CONTINUATION_AFTER_DEEPFUSION/PREVIOUS_DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/PREVIOUS_F3/R1/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "DEEPFUSIONCDR",
+    "split_guess": "R1",
+    "rows": 8,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "validation_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "improved",
+      "stale_epochs",
+      "seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "11f68846e34bb519e90ed4015d7117127cd5485870c172bf099356ef2ec5d515",
+    "bytes": 767
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_MASTER_CONTINUATION_AFTER_DEEPFUSION/PREVIOUS_DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/PREVIOUS_F3/R2/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "DEEPFUSIONCDR",
+    "split_guess": "R2",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "validation_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "improved",
+      "stale_epochs",
+      "seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "0dba706b7a26f266a85c40e218f23e8b3632cf560e7f4fba4b242939781f0ad7",
+    "bytes": 2691
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_MASTER_CONTINUATION_AFTER_DEEPFUSION/PREVIOUS_DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/PREVIOUS_F3/R3/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "DEEPFUSIONCDR",
+    "split_guess": "R3",
+    "rows": 7,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "validation_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "improved",
+      "stale_epochs",
+      "seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "fab0176d04fff4643d94f9099ae497de4fafc1788eaff29a94bcad2ac4407259",
+    "bytes": 686
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_RESUME_AFTER_DEEPFUSION/DEEPFUSION_5OF5_HANDOFF/F5/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "DEEPFUSIONCDR",
+    "split_guess": "UNKNOWN",
+    "rows": 19,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "validation_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "improved",
+      "stale_epochs",
+      "seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "d6d497ddd02ae1e8656c12192f9878f1b3acc92fe47b1d59431ac0c0442edc7c",
+    "bytes": 1749
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_RESUME_AFTER_DEEPFUSION/DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/F4/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "DEEPFUSIONCDR",
+    "split_guess": "UNKNOWN",
+    "rows": 13,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "validation_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "improved",
+      "stale_epochs",
+      "seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "0fa1a756382337762a2f94fc95c8b0394b2078ca32314eeec5fabd8d91deee26",
+    "bytes": 1205
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_RESUME_AFTER_DEEPFUSION/DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/PREVIOUS_F3/R1/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "DEEPFUSIONCDR",
+    "split_guess": "R1",
+    "rows": 8,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "validation_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "improved",
+      "stale_epochs",
+      "seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "11f68846e34bb519e90ed4015d7117127cd5485870c172bf099356ef2ec5d515",
+    "bytes": 767
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_RESUME_AFTER_DEEPFUSION/DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/PREVIOUS_F3/R2/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "DEEPFUSIONCDR",
+    "split_guess": "R2",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "validation_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "improved",
+      "stale_epochs",
+      "seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "0dba706b7a26f266a85c40e218f23e8b3632cf560e7f4fba4b242939781f0ad7",
+    "bytes": 2691
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_RESUME_AFTER_DEEPFUSION/DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/PREVIOUS_F3/R3/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "DEEPFUSIONCDR",
+    "split_guess": "R3",
+    "rows": 7,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "validation_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "improved",
+      "stale_epochs",
+      "seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "fab0176d04fff4643d94f9099ae497de4fafc1788eaff29a94bcad2ac4407259",
+    "bytes": 686
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-step23d2-deepfusioncdr-adapted-continuation/STEP23D1C_GCNPATH_RESOURCE_CONSTRAINED_V1/runs/CELL_BLIND_R1/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "GCNPATH",
+    "split_guess": "CELL_BLIND_R1",
+    "rows": 13,
+    "columns": [
+      "EPOCH",
+      "TRAIN_MSE",
+      "VALIDATION_RMSE",
+      "BEST_VALIDATION_RMSE",
+      "BEST_EPOCH",
+      "IMPROVED",
+      "PATIENCE_COUNTER",
+      "SECONDS"
+    ],
+    "has_test_column": false,
+    "sha256": "980b4c315914b0e9e0604b1e234c86344d84534a234b8d18ef92f7aa347b501b",
+    "bytes": 1210
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-step23d2-deepfusioncdr-adapted-continuation/STEP23D1C_GCNPATH_RESOURCE_CONSTRAINED_V1/runs/SCAFFOLD_DRUG_BLIND_R1/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "GCNPATH",
+    "split_guess": "SCAFFOLD_DRUG_BLIND_R1",
+    "rows": 8,
+    "columns": [
+      "EPOCH",
+      "TRAIN_MSE",
+      "VALIDATION_RMSE",
+      "BEST_VALIDATION_RMSE",
+      "BEST_EPOCH",
+      "IMPROVED",
+      "PATIENCE_COUNTER",
+      "SECONDS"
+    ],
+    "has_test_column": false,
+    "sha256": "d0799e5041858551f534842c76e2c2419efa3c0d7b94fde2d053df2378924dce",
+    "bytes": 773
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-step23d2-deepfusioncdr-adapted-continuation/STEP23D1C_GCNPATH_RESOURCE_CONSTRAINED_V1/runs/STRICT_DOUBLE_BLIND_R1/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "GCNPATH",
+    "split_guess": "STRICT_DOUBLE_BLIND_R1",
+    "rows": 15,
+    "columns": [
+      "EPOCH",
+      "TRAIN_MSE",
+      "VALIDATION_RMSE",
+      "BEST_VALIDATION_RMSE",
+      "BEST_EPOCH",
+      "IMPROVED",
+      "PATIENCE_COUNTER",
+      "SECONDS"
+    ],
+    "has_test_column": false,
+    "sha256": "5a2457220f0e03d8185ad838546fd7bfbc9f1f81aa79a1f526c90ef35fc25cb6",
+    "bytes": 1400
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-step23d2-deepfusioncdr-adapted-continuation/STEP23D1C_GCNPATH_RESOURCE_CONSTRAINED_V1/runs/STRICT_DOUBLE_BLIND_R2/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "GCNPATH",
+    "split_guess": "STRICT_DOUBLE_BLIND_R2",
+    "rows": 14,
+    "columns": [
+      "EPOCH",
+      "TRAIN_MSE",
+      "VALIDATION_RMSE",
+      "BEST_VALIDATION_RMSE",
+      "BEST_EPOCH",
+      "IMPROVED",
+      "PATIENCE_COUNTER",
+      "SECONDS"
+    ],
+    "has_test_column": false,
+    "sha256": "743ecec3c0968b1858db26393b0bf7f06733aa96bbbcdd44ae3b1f8fe311f834",
+    "bytes": 1275
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-step23d2-deepfusioncdr-adapted-continuation/STEP23D1C_GCNPATH_RESOURCE_CONSTRAINED_V1/runs/STRICT_DOUBLE_BLIND_R3/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "GCNPATH",
+    "split_guess": "STRICT_DOUBLE_BLIND_R3",
+    "rows": 10,
+    "columns": [
+      "EPOCH",
+      "TRAIN_MSE",
+      "VALIDATION_RMSE",
+      "BEST_VALIDATION_RMSE",
+      "BEST_EPOCH",
+      "IMPROVED",
+      "PATIENCE_COUNTER",
+      "SECONDS"
+    ],
+    "has_test_column": false,
+    "sha256": "ccc5c4ae9ff7a5b003369d72e329bbb228c5763dace533d9b4681c55c61f389e",
+    "bytes": 961
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R1_S5201/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "PPG_DRN",
+    "split_guess": "STRICT_DOUBLE_BLIND_R1",
+    "rows": 15,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "val_rmse",
+      "val_within_drug_scc",
+      "best_val_rmse",
+      "best_epoch",
+      "patience",
+      "sec"
+    ],
+    "has_test_column": false,
+    "sha256": "094c3b336c4bfcaaada6063a262e6b47cb35000420b2745d846605bfcff9cf06",
+    "bytes": 1584
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R1_S5301/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "PPG_DRN",
+    "split_guess": "STRICT_DOUBLE_BLIND_R1",
+    "rows": 14,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "val_rmse",
+      "val_within_drug_scc",
+      "best_val_rmse",
+      "best_epoch",
+      "patience",
+      "sec"
+    ],
+    "has_test_column": false,
+    "sha256": "6a3d171afb7b273e803bff01bf8092b0a4e6f19e8f3939b266e8282843ec7278",
+    "bytes": 1487
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R2_S5202/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "PPG_DRN",
+    "split_guess": "STRICT_DOUBLE_BLIND_R2",
+    "rows": 26,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "val_rmse",
+      "val_within_drug_scc",
+      "best_val_rmse",
+      "best_epoch",
+      "patience",
+      "sec"
+    ],
+    "has_test_column": false,
+    "sha256": "63241c33eee48457b783429568b36b94b3ae34e3d8e0e41ee0b8b1d0b867fdc4",
+    "bytes": 2707
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R2_S5302/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "PPG_DRN",
+    "split_guess": "STRICT_DOUBLE_BLIND_R2",
+    "rows": 7,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "val_rmse",
+      "val_within_drug_scc",
+      "best_val_rmse",
+      "best_epoch",
+      "patience",
+      "sec"
+    ],
+    "has_test_column": false,
+    "sha256": "732a5bb5cbc8d857fa8a4ea46b8a7da7176390de62b172e9af80957b917cc587",
+    "bytes": 787
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R3_S5203/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "PPG_DRN",
+    "split_guess": "STRICT_DOUBLE_BLIND_R3",
+    "rows": 9,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "val_rmse",
+      "val_within_drug_scc",
+      "best_val_rmse",
+      "best_epoch",
+      "patience",
+      "sec"
+    ],
+    "has_test_column": false,
+    "sha256": "2658b3aee5fde06faedd3b7dc05f1a905ac3457113def3683a8754f1bf81ca23",
+    "bytes": 986
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R3_S5303/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "PPG_DRN",
+    "split_guess": "STRICT_DOUBLE_BLIND_R3",
+    "rows": 7,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "val_rmse",
+      "val_within_drug_scc",
+      "best_val_rmse",
+      "best_epoch",
+      "patience",
+      "sec"
+    ],
+    "has_test_column": false,
+    "sha256": "46d0e198ad35bab3415d7d1b75ac4c155393d195874300388dab534110ebdb0c",
+    "bytes": 775
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-master-resume-handoff-2026-10-12/NAFIZ_MASTER/research_zips/NAFIZ_STEP23D3_T1B_STRICT_R1_COMPACT_HANDOFF/NAFIZ_STEP23D3_T1B_STRICT_R1_HANDOFF/results/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "HYPERGRAPHCDR",
+    "split_guess": "STRICT_R1",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_total_loss",
+      "train_regression_mse",
+      "val_rmse",
+      "best_val_rmse",
+      "improved",
+      "bad_epochs",
+      "epoch_seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "59577253ade746ce73736d54e8e6a3ba3a9459026a466a6c630687203138c8f9",
+    "bytes": 3199
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-master-resume-handoff-2026-10-12/NAFIZ_MASTER/research_zips/NAFIZ_STEP23D3_T2E_STRICT_R2_COMPACT_HANDOFF/NAFIZ_STEP23D3_T2E_STRICT_R2_HANDOFF/results/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "HYPERGRAPHCDR",
+    "split_guess": "STRICT_R2",
+    "rows": 7,
+    "columns": [
+      "epoch",
+      "train_total_loss",
+      "train_regression_mse",
+      "val_rmse",
+      "best_val_rmse",
+      "improved",
+      "bad_epochs",
+      "epoch_seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "9c16c9aae0e0757f4685ee6aea97ecfdd78615c90d499d73456043900adad02a",
+    "bytes": 817
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-master-resume-handoff-2026-10-12/NAFIZ_MASTER/research_zips/NAFIZ_STEP23D3_T3E_STRICT_R3_COMPACT_HANDOFF/NAFIZ_STEP23D3_T3E_STRICT_R3_HANDOFF/results/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "HYPERGRAPHCDR",
+    "split_guess": "STRICT_R3",
+    "rows": 16,
+    "columns": [
+      "epoch",
+      "train_total_loss",
+      "train_regression_mse",
+      "val_rmse",
+      "best_val_rmse",
+      "improved",
+      "bad_epochs",
+      "epoch_seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "4170ab5133c1271656af3ac0da8830508af2a88681cea719102c648da9fc9a28",
+    "bytes": 1752
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-master-resume-handoff-2026-10-12/NAFIZ_MASTER/research_zips/NAFIZ_STEP23D3_T4E_SCAFFOLD_R1_COMPACT_HANDOFF/NAFIZ_STEP23D3_T4E_SCAFFOLD_R1_HANDOFF/results/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "HYPERGRAPHCDR",
+    "split_guess": "SCAFFOLD_R1",
+    "rows": 30,
+    "columns": [
+      "epoch",
+      "train_total_loss",
+      "train_regression_mse",
+      "val_rmse",
+      "best_val_rmse",
+      "improved",
+      "bad_epochs",
+      "epoch_seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "e3b040da587f7edffa3add2283c2aba34405543cf74cce12430b780fabc8de7e",
+    "bytes": 3196
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-master-resume-handoff-2026-10-12/NAFIZ_MASTER/research_zips/NAFIZ_STEP23D3_T5E_CELL_R1_COMPACT_HANDOFF/NAFIZ_CELL_R1/results/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "HYPERGRAPHCDR",
+    "split_guess": "CELL_R1",
+    "rows": 25,
+    "columns": [
+      "epoch",
+      "train_total_loss",
+      "train_regression_mse",
+      "val_rmse",
+      "best_val_rmse",
+      "improved",
+      "bad_epochs",
+      "epoch_seconds"
+    ],
+    "has_test_column": false,
+    "sha256": "e46b851e40061b20be231624a639ef42dcafb34b075a9c6b9811c35a97b8d834",
+    "bytes": 2683
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-artifacts/NAFIZ_PPG_DRN_CELL_BLIND_R1/CELL_BLIND_R1/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "PPG_DRN",
+    "split_guess": "CELL_BLIND_R1",
+    "rows": 9,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "val_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "patience",
+      "sec"
+    ],
+    "has_test_column": false,
+    "sha256": "e930bc0157f0a8c29d87a723f8ef3a43e4d2ac2769347ff8c22be723eb8f26a6",
+    "bytes": 793
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-artifacts/NAFIZ_PPG_DRN_SCAFFOLD_DRUG_BLIND_R1/SCAFFOLD_DRUG_BLIND_R1/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "PPG_DRN",
+    "split_guess": "SCAFFOLD_DRUG_BLIND_R1",
+    "rows": 14,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "val_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "patience",
+      "sec"
+    ],
+    "has_test_column": false,
+    "sha256": "f0ca12b25cde30711ab92f26931201c24aac8a639e2d4cdd50775b209a66ee52",
+    "bytes": 1186
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-artifacts/NAFIZ_PPG_DRN_STRICT_DOUBLE_BLIND_R1/STRICT_DOUBLE_BLIND_R1/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "PPG_DRN",
+    "split_guess": "STRICT_DOUBLE_BLIND_R1",
+    "rows": 7,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "val_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "patience",
+      "sec"
+    ],
+    "has_test_column": false,
+    "sha256": "21377a8db983ffaab41a0e66d583cfdd2a36f5f841a89c13a23b19f03d970767",
+    "bytes": 619
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-artifacts/NAFIZ_PPG_DRN_STRICT_DOUBLE_BLIND_R2/STRICT_DOUBLE_BLIND_R2/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "PPG_DRN",
+    "split_guess": "STRICT_DOUBLE_BLIND_R2",
+    "rows": 13,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "val_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "patience",
+      "sec"
+    ],
+    "has_test_column": false,
+    "sha256": "d6426a02b7f2f3a8c3cddfe1700fd100c2d9ab8b2c87231ff9fb53c1e0450327",
+    "bytes": 1109
+  },
+  {
+    "source": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-artifacts/NAFIZ_PPG_DRN_STRICT_DOUBLE_BLIND_R3/STRICT_DOUBLE_BLIND_R3/TRAINING_HISTORY.csv",
+    "inner_path": "",
+    "model_guess": "PPG_DRN",
+    "split_guess": "STRICT_DOUBLE_BLIND_R3",
+    "rows": 7,
+    "columns": [
+      "epoch",
+      "train_mse",
+      "val_rmse",
+      "best_val_rmse",
+      "best_epoch",
+      "patience",
+      "sec"
+    ],
+    "has_test_column": false,
+    "sha256": "057fd1682e3ca85a2ad1827fa57a77c1c2114944b142eb19b01bdac3263c963f",
+    "bytes": 623
+  }
+]

@@ -3,7 +3,8 @@ integrated-gradients outputs of the Kaggle cell E10 (NAFIZ_E10_EXPLAINABILITY.zi
 Usage: python xai_posthoc.py /path/to/unzipped/NAFIZ_E10_EXPLAINABILITY
 
 Consensus: pathways ranked by global importance (mean |IG|) in each of the 5 runs; the 25 pathways with the lowest median
-rank are listed (ties by matrix index) with the number of runs in which they are in the top 5% (rank <= 106 of 2,123). Names come from the union of the per-run top-30 lists.
+rank are listed (ties by matrix index) with the number of runs in which they are in the top 5% (rank <= 106 of 2,123).
+Pathway names: full table exported by the Kaggle cell E10R. Names come from the union of the per-run top-30 lists.
 Case studies: per pair, share of |IG| on the pathway set divided by the set's share under uniform attribution; averaged over
 each drug's explained pairs in all runs; drugs without a GDSC putative-target annotation are excluded (195 remain). One-sided Mann-Whitney test, target-class drugs vs all other drugs; Holm over 3 sets.
 """
@@ -17,8 +18,7 @@ E10 = Path(sys.argv[1]); OUT = HERE / "out"; OUT.mkdir(exist_ok=True)
 RUNS = ["STRICT_DOUBLE_BLIND_R1", "STRICT_DOUBLE_BLIND_R2", "STRICT_DOUBLE_BLIND_R3", "SCAFFOLD_DRUG_BLIND_R1", "CELL_BLIND_R1"]
 Z = {r: np.load(E10 / r / "E10_PAIR_PATHWAY_IG.npz") for r in RUNS}
 NP = Z[RUNS[0]]["global_importance"].shape[0]; TOP = int(np.floor(0.05 * NP))
-names = (pd.concat([pd.read_csv(E10 / r / "E10_TOP30_PATHWAYS.csv") for r in RUNS]).drop_duplicates("PATHWAY_MATRIX_INDEX")
-           .set_index("PATHWAY_MATRIX_INDEX").PATHWAY_NAME)
+names = pd.read_csv(REPO / "data/gdsc2/E10R/E10R_PATHWAY_NAMES.csv").set_index("PATHWAY_MATRIX_INDEX").PATHWAY_NAME  # all 2,123 (E10R)
 
 # ---- consensus
 R = np.stack([(-Z[r]["global_importance"].astype(np.float64)).argsort(kind="stable").argsort() + 1 for r in RUNS], 1)

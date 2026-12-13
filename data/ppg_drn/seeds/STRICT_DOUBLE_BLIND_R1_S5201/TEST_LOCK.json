@@ -1,0 +1,19 @@
+{
+  "run": "STRICT_DOUBLE_BLIND_R1",
+  "run_id": "STRICT_DOUBLE_BLIND_R1_S5201",
+  "seed": 5201,
+  "best_checkpoint_locked": true,
+  "best_epoch": 9,
+  "secondary_checkpoint": "best validation within-drug SCC (exploratory)",
+  "secondary_epoch": 3,
+  "secondary_val_within_drug_scc": 0.42983808550914676,
+  "secondary_checkpoint_sha256": "32be935b3e23b6962246a0665cdd2ddeaccc88c192b271689ba6ee84943a0499",
+  "best_val_rmse": 2.2598356103302133,
+  "best_checkpoint_sha256": "744a7e9eea982d021c99516291389d7d1f87a4d7534bdfa4850e6b4b49450dca",
+  "epochs_run": 15,
+  "selection": "validation RMSE only",
+  "locked_utc": "2026-12-06T10:12:42Z",
+  "model_source_sha256": "0381f0ae7b981a87d388d010884d0c60761da1235d7fa67a42eecfe633d0a25c",
+  "data_module_sha256": "f546077577618f934f832b81bcec37bca49c3132c04c6ed441c477bc982fca5d",
+  "amendment_sha256": "cb98a0e061551ccb9e3531d3fa2de2186553afcce3171ef762388bf73b56dec2"
+}

@@ -1,0 +1,72 @@
+{
+  "stage": "PPG_DRN-SEED",
+  "model": "PPG_DRN",
+  "variant": "FULL",
+  "run": "STRICT_DOUBLE_BLIND_R3_S5203",
+  "split": "STRICT_DOUBLE_BLIND_R3",
+  "seed": 5203,
+  "secondary_epoch": 3,
+  "counts": {
+    "TRAIN": 86464,
+    "VALIDATION": 1350,
+    "TEST": 1374,
+    "UNUSED": 45918
+  },
+  "best_epoch": 3,
+  "epochs_run": 9,
+  "hit_epoch_cap": false,
+  "best_val_rmse": 2.8287061696848292,
+  "val_rmse_recomputed_from_locked_checkpoint": 2.828706198320635,
+  "test_metrics": {
+    "FULL": {
+      "RMSE": 2.3812422169797753,
+      "MAE": 1.8749178450572193,
+      "R2": -0.617044453248611,
+      "PCC": 0.15183826093666863,
+      "SCC": 0.13816705377080296,
+      "N": 1374,
+      "WITHIN_DRUG_SCC": 0.3502715290133776
+    },
+    "WDSCC_CHECKPOINT": {
+      "RMSE": 2.3812422132010607,
+      "MAE": 1.8749178220656166,
+      "R2": -0.617044448116542,
+      "PCC": 0.15183826260421668,
+      "SCC": 0.13816705377080296,
+      "N": 1374,
+      "WITHIN_DRUG_SCC": 0.3502715290133776
+    }
+  },
+  "test_evaluation_count": 1,
+  "train_y_mean": 2.745570927813888,
+  "scaler_train_cells": 570,
+  "drug_overlap": 0,
+  "cell_overlap": 0,
+  "best_checkpoint_sha256": "69b47bb591f37a5f2ab357a4a47c1b4f2d318f7ac432367ac7e460ed6fb67e6e",
+  "budget": {
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "batch_size": 256,
+    "max_epochs": 30,
+    "patience": 6,
+    "grad_clip": 5.0,
+    "loss": "MSE",
+    "modality_dropout_p": 0.3,
+    "variant": "FULL"
+  },
+  "model_source_sha256": "0381f0ae7b981a87d388d010884d0c60761da1235d7fa67a42eecfe633d0a25c",
+  "data_module_sha256": "f546077577618f934f832b81bcec37bca49c3132c04c6ed441c477bc982fca5d",
+  "amendment_sha256": "cb98a0e061551ccb9e3531d3fa2de2186553afcce3171ef762388bf73b56dec2",
+  "frozen_split_sha256": "a64c591c196775c405ef23dfaf6cac139e77dd3643bd3dec3c4a70369ff1aca3",
+  "minutes": 3.5765992204348245,
+  "cuda_nondeterminism": "index_add_/scatter_reduce on CUDA are non-deterministic",
+  "files": {
+    "ATTEMPT_20261206T102302.json": "8a390f6e3b61e49b248f4e5128b05f132c59e28b97e4c23ebde152398d299c4c",
+    "BEST_CHECKPOINT.pt": "69b47bb591f37a5f2ab357a4a47c1b4f2d318f7ac432367ac7e460ed6fb67e6e",
+    "BEST_WITHIN_DRUG_SCC_CHECKPOINT.pt": "b5d149f1a31f62689e2d4c041f0f648682d6513ab0ae60e807dfffe79a946956",
+    "TEST_LOCK.json": "8c15cad880166ea5c400ca5446199c7b73207bf0c052a2e7f196d8a01e8e5fd4",
+    "TEST_PREDICTIONS.csv": "fd44c5605841f75092d423821f2bf423559e09531a38297a60b2f74ae89958bf",
+    "TRAINING_HISTORY.csv": "2658b3aee5fde06faedd3b7dc05f1a905ac3457113def3683a8754f1bf81ca23"
+  }
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "file": "000_DEEPFUSIONCDR_UNKNOWN_d6d497dd.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_MASTER_CONTINUATION_AFTER_DEEPFUSION/PREVIOUS_DEEPFUSION_5OF5_HANDOFF/F5/TRAINING_HISTORY.csv",
+    "sha256": "d6d497ddd02ae1e8656c12192f9878f1b3acc92fe47b1d59431ac0c0442edc7c"
+  },
+  {
+    "file": "001_DEEPFUSIONCDR_UNKNOWN_0fa1a756.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_MASTER_CONTINUATION_AFTER_DEEPFUSION/PREVIOUS_DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/F4/TRAINING_HISTORY.csv",
+    "sha256": "0fa1a756382337762a2f94fc95c8b0394b2078ca32314eeec5fabd8d91deee26"
+  },
+  {
+    "file": "002_DEEPFUSIONCDR_R1_11f68846.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_MASTER_CONTINUATION_AFTER_DEEPFUSION/PREVIOUS_DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/PREVIOUS_F3/R1/TRAINING_HISTORY.csv",
+    "sha256": "11f68846e34bb519e90ed4015d7117127cd5485870c172bf099356ef2ec5d515"
+  },
+  {
+    "file": "003_DEEPFUSIONCDR_R2_0dba706b.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_MASTER_CONTINUATION_AFTER_DEEPFUSION/PREVIOUS_DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/PREVIOUS_F3/R2/TRAINING_HISTORY.csv",
+    "sha256": "0dba706b7a26f266a85c40e218f23e8b3632cf560e7f4fba4b242939781f0ad7"
+  },
+  {
+    "file": "004_DEEPFUSIONCDR_R3_fab0176d.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/continuation-after-deepfusion/NAFIZ_MASTER_CONTINUATION_AFTER_DEEPFUSION/PREVIOUS_DEEPFUSION_5OF5_HANDOFF/PREVIOUS_F4_HANDOFF/PREVIOUS_F3/R3/TRAINING_HISTORY.csv",
+    "sha256": "fab0176d04fff4643d94f9099ae497de4fafc1788eaff29a94bcad2ac4407259"
+  },
+  {
+    "file": "005_HYPERGRAPHCDR_STRICT_R1_59577253.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-master-resume-handoff-2026-10-12/NAFIZ_MASTER/research_zips/NAFIZ_STEP23D3_T1B_STRICT_R1_COMPACT_HANDOFF/NAFIZ_STEP23D3_T1B_STRICT_R1_HANDOFF/results/TRAINING_HISTORY.csv",
+    "sha256": "59577253ade746ce73736d54e8e6a3ba3a9459026a466a6c630687203138c8f9"
+  },
+  {
+    "file": "006_HYPERGRAPHCDR_STRICT_R2_9c16c9aa.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-master-resume-handoff-2026-10-12/NAFIZ_MASTER/research_zips/NAFIZ_STEP23D3_T2E_STRICT_R2_COMPACT_HANDOFF/NAFIZ_STEP23D3_T2E_STRICT_R2_HANDOFF/results/TRAINING_HISTORY.csv",
+    "sha256": "9c16c9aae0e0757f4685ee6aea97ecfdd78615c90d499d73456043900adad02a"
+  },
+  {
+    "file": "007_HYPERGRAPHCDR_STRICT_R3_4170ab51.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-master-resume-handoff-2026-10-12/NAFIZ_MASTER/research_zips/NAFIZ_STEP23D3_T3E_STRICT_R3_COMPACT_HANDOFF/NAFIZ_STEP23D3_T3E_STRICT_R3_HANDOFF/results/TRAINING_HISTORY.csv",
+    "sha256": "4170ab5133c1271656af3ac0da8830508af2a88681cea719102c648da9fc9a28"
+  },
+  {
+    "file": "008_HYPERGRAPHCDR_SCAFFOLD_R1_e3b040da.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-master-resume-handoff-2026-10-12/NAFIZ_MASTER/research_zips/NAFIZ_STEP23D3_T4E_SCAFFOLD_R1_COMPACT_HANDOFF/NAFIZ_STEP23D3_T4E_SCAFFOLD_R1_HANDOFF/results/TRAINING_HISTORY.csv",
+    "sha256": "e3b040da587f7edffa3add2283c2aba34405543cf74cce12430b780fabc8de7e"
+  },
+  {
+    "file": "009_HYPERGRAPHCDR_CELL_R1_e46b851e.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-master-resume-handoff-2026-10-12/NAFIZ_MASTER/research_zips/NAFIZ_STEP23D3_T5E_CELL_R1_COMPACT_HANDOFF/NAFIZ_CELL_R1/results/TRAINING_HISTORY.csv",
+    "sha256": "e46b851e40061b20be231624a639ef42dcafb34b075a9c6b9811c35a97b8d834"
+  },
+  {
+    "file": "010_PPG_DRN_CELL_BLIND_R1_e930bc01.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-artifacts/NAFIZ_PPG_DRN_CELL_BLIND_R1/CELL_BLIND_R1/TRAINING_HISTORY.csv",
+    "sha256": "e930bc0157f0a8c29d87a723f8ef3a43e4d2ac2769347ff8c22be723eb8f26a6"
+  },
+  {
+    "file": "011_PPG_DRN_SCAFFOLD_DRUG_BLIND_R1_f0ca12b2.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-artifacts/NAFIZ_PPG_DRN_SCAFFOLD_DRUG_BLIND_R1/SCAFFOLD_DRUG_BLIND_R1/TRAINING_HISTORY.csv",
+    "sha256": "f0ca12b25cde30711ab92f26931201c24aac8a639e2d4cdd50775b209a66ee52"
+  },
+  {
+    "file": "012_PPG_DRN_STRICT_DOUBLE_BLIND_R1_21377a8d.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-artifacts/NAFIZ_PPG_DRN_STRICT_DOUBLE_BLIND_R1/STRICT_DOUBLE_BLIND_R1/TRAINING_HISTORY.csv",
+    "sha256": "21377a8db983ffaab41a0e66d583cfdd2a36f5f841a89c13a23b19f03d970767"
+  },
+  {
+    "file": "013_PPG_DRN_STRICT_DOUBLE_BLIND_R2_d6426a02.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-artifacts/NAFIZ_PPG_DRN_STRICT_DOUBLE_BLIND_R2/STRICT_DOUBLE_BLIND_R2/TRAINING_HISTORY.csv",
+    "sha256": "d6426a02b7f2f3a8c3cddfe1700fd100c2d9ab8b2c87231ff9fb53c1e0450327"
+  },
+  {
+    "file": "014_PPG_DRN_STRICT_DOUBLE_BLIND_R3_057fd168.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-artifacts/NAFIZ_PPG_DRN_STRICT_DOUBLE_BLIND_R3/STRICT_DOUBLE_BLIND_R3/TRAINING_HISTORY.csv",
+    "sha256": "057fd1682e3ca85a2ad1827fa57a77c1c2114944b142eb19b01bdac3263c963f"
+  },
+  {
+    "file": "015_PPG_DRN_STRICT_DOUBLE_BLIND_R1_094c3b33.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R1_S5201/TRAINING_HISTORY.csv",
+    "sha256": "094c3b336c4bfcaaada6063a262e6b47cb35000420b2745d846605bfcff9cf06"
+  },
+  {
+    "file": "016_PPG_DRN_STRICT_DOUBLE_BLIND_R1_6a3d171a.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R1_S5301/TRAINING_HISTORY.csv",
+    "sha256": "6a3d171afb7b273e803bff01bf8092b0a4e6f19e8f3939b266e8282843ec7278"
+  },
+  {
+    "file": "017_PPG_DRN_STRICT_DOUBLE_BLIND_R2_63241c33.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R2_S5202/TRAINING_HISTORY.csv",
+    "sha256": "63241c33eee48457b783429568b36b94b3ae34e3d8e0e41ee0b8b1d0b867fdc4"
+  },
+  {
+    "file": "018_PPG_DRN_STRICT_DOUBLE_BLIND_R2_732a5bb5.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R2_S5302/TRAINING_HISTORY.csv",
+    "sha256": "732a5bb5cbc8d857fa8a4ea46b8a7da7176390de62b172e9af80957b917cc587"
+  },
+  {
+    "file": "019_PPG_DRN_STRICT_DOUBLE_BLIND_R3_2658b3ae.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R3_S5203/TRAINING_HISTORY.csv",
+    "sha256": "2658b3aee5fde06faedd3b7dc05f1a905ac3457113def3683a8754f1bf81ca23"
+  },
+  {
+    "file": "020_PPG_DRN_STRICT_DOUBLE_BLIND_R3_46d0e198.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-ppg-drn-seed-runs/STRICT_DOUBLE_BLIND_R3_S5303/TRAINING_HISTORY.csv",
+    "sha256": "46d0e198ad35bab3415d7d1b75ac4c155393d195874300388dab534110ebdb0c"
+  },
+  {
+    "file": "021_GCNPATH_CELL_BLIND_R1_980b4c31.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-step23d2-deepfusioncdr-adapted-continuation/STEP23D1C_GCNPATH_RESOURCE_CONSTRAINED_V1/runs/CELL_BLIND_R1/TRAINING_HISTORY.csv",
+    "sha256": "980b4c315914b0e9e0604b1e234c86344d84534a234b8d18ef92f7aa347b501b"
+  },
+  {
+    "file": "022_GCNPATH_SCAFFOLD_DRUG_BLIND_R1_d0799e50.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-step23d2-deepfusioncdr-adapted-continuation/STEP23D1C_GCNPATH_RESOURCE_CONSTRAINED_V1/runs/SCAFFOLD_DRUG_BLIND_R1/TRAINING_HISTORY.csv",
+    "sha256": "d0799e5041858551f534842c76e2c2419efa3c0d7b94fde2d053df2378924dce"
+  },
+  {
+    "file": "023_GCNPATH_STRICT_DOUBLE_BLIND_R1_5a245722.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-step23d2-deepfusioncdr-adapted-continuation/STEP23D1C_GCNPATH_RESOURCE_CONSTRAINED_V1/runs/STRICT_DOUBLE_BLIND_R1/TRAINING_HISTORY.csv",
+    "sha256": "5a2457220f0e03d8185ad838546fd7bfbc9f1f81aa79a1f526c90ef35fc25cb6"
+  },
+  {
+    "file": "024_GCNPATH_STRICT_DOUBLE_BLIND_R2_743ecec3.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-step23d2-deepfusioncdr-adapted-continuation/STEP23D1C_GCNPATH_RESOURCE_CONSTRAINED_V1/runs/STRICT_DOUBLE_BLIND_R2/TRAINING_HISTORY.csv",
+    "sha256": "743ecec3c0968b1858db26393b0bf7f06733aa96bbbcdd44ae3b1f8fe311f834"
+  },
+  {
+    "file": "025_GCNPATH_STRICT_DOUBLE_BLIND_R3_ccc5c4ae.csv",
+    "first_seen_at": "/kaggle/input/datasets/nafiznoyon/nafiz-step23d2-deepfusioncdr-adapted-continuation/STEP23D1C_GCNPATH_RESOURCE_CONSTRAINED_V1/runs/STRICT_DOUBLE_BLIND_R3/TRAINING_HISTORY.csv",
+    "sha256": "ccc5c4ae9ff7a5b003369d72e329bbb228c5763dace533d9b4681c55c61f389e"
+  }
+]

@@ -55,7 +55,7 @@ b.set_xlim(0.17, 0.46); b.set_ylim(0.15, 0.5)
 b.set_xlabel("Within-drug SCC\n(which cell line is more sensitive)"); b.set_ylabel("Drug-level SCC\n(which drug is more potent)")
 panel(b, "b", x=-0.33)
 
-# (c) selected epoch vs within-drug SCC, 18 strict PPG-DRN runs
+# (c) selected epoch vs within-drug SCC, 30 strict PPG-DRN runs
 root = REPO / "data" / "ppg_drn"; pts = []
 for r in ["STRICT_DOUBLE_BLIND_R1", "STRICT_DOUBLE_BLIND_R2", "STRICT_DOUBLE_BLIND_R3"]:
     for var, base, col in [("FULL", root / "full", "Y_PRED_FULL")] + [(v, root / "ablations" / v, "Y_PRED") for v in
@@ -63,19 +63,27 @@ for r in ["STRICT_DOUBLE_BLIND_R1", "STRICT_DOUBLE_BLIND_R2", "STRICT_DOUBLE_BLI
         d = pd.read_csv(base / r / "TEST_PREDICTIONS.csv"); ep = json.load(open(base / r / "RUN_COMPLETE.json"))["best_epoch"]
         wd = np.mean([spearmanr(g.Y_TRUE_LN_IC50, g[col])[0] for _, g in d.groupby("DRUG_PARENT_ROW") if len(g) >= 10 and g[col].std() > 0])
         pts.append(dict(run=r[-2:], var=var, epoch=ep, wd=wd))
-pts = pd.DataFrame(pts); assert len(pts) == 18
+    for sd in (5201, 5301, 5401, 5501):   # four further training seeds per strict replicate (post hoc, Sections S17 and S26)
+        sdir = root / ("seeds" if sd < 5400 else "seeds2") / f"{r}_S{sd + int(r[-1]) - 1}"
+        d = pd.read_csv(sdir / "TEST_PREDICTIONS.csv"); ep = json.load(open(sdir / "RUN_COMPLETE.json"))["best_epoch"]
+        wd = np.mean([spearmanr(g.Y_TRUE_LN_IC50, g["Y_PRED_FULL"])[0] for _, g in d.groupby("DRUG_PARENT_ROW") if len(g) >= 10 and g["Y_PRED_FULL"].std() > 0])
+        pts.append(dict(run=r[-2:], var="FULL_SEED", epoch=ep, wd=wd))
+pts = pd.DataFrame(pts); assert len(pts) == 30
 lo = min(GR[m][0] for m in LM[:-1]); hi = max(GR[m][0] for m in LM[:-1])
 other = [gran(W[W.RUN == r], m)[0] for m in LM[:-1] for r in ["STRICT_DOUBLE_BLIND_R1", "STRICT_DOUBLE_BLIND_R2", "STRICT_DOUBLE_BLIND_R3"]]
 c.axhspan(min(other), max(other), color=GRID, lw=0, zorder=0)
 MK = {"R1": "o", "R2": "s", "R3": "^"}
 for _, p in pts.iterrows():
-    full = p["var"] == "FULL"
-    JIT = dict(FULL=0.5, EXPRESSION_ONLY=-0.7, EXPRESSION_PLUS_DAMAGING=-0.35, NO_DRUG_GRAPH=0.0, NO_PATHWAY_MODULE=0.35, NO_TARGET_PRIOR=-1.05)
-    c.plot(p.epoch + JIT[p["var"]], p.wd, MK[p.run], ms=3.8 if full else 3.4, color=PPG if full else GRAY, mec="white", mew=0.3, zorder=4 if full else 3)
+    full = p["var"] in ("FULL", "FULL_SEED")
+    JIT = dict(FULL=0.5, FULL_SEED=0.85, EXPRESSION_ONLY=-0.7, EXPRESSION_PLUS_DAMAGING=-0.35, NO_DRUG_GRAPH=0.0, NO_PATHWAY_MODULE=0.35, NO_TARGET_PRIOR=-1.05)
+    if p["var"] == "FULL_SEED":
+        c.plot(p.epoch + JIT[p["var"]], p.wd, MK[p.run], ms=3.8, color=PPG, mfc="white", mec=PPG, mew=0.8, zorder=5)
+    else:
+        c.plot(p.epoch + JIT[p["var"]], p.wd, MK[p.run], ms=3.8 if full else 3.4, color=PPG if full else GRAY, mec="white", mew=0.3, zorder=4 if full else 3)
 c.set_xlabel("Epoch selected by early stopping"); c.set_ylabel("Within-drug SCC")
-c.set_xlim(-0.5, max(pts.epoch) + 1); c.set_ylim(0.05, 0.5)
-c.legend([Line2D([], [], marker=MK[k], ls="", color=INK2, ms=3.2) for k in MK] + [Line2D([], [], marker="o", ls="", color=PPG, ms=3.2), Line2D([], [], marker="o", ls="", color=GRAY, ms=3.2)],
-         ["strict R1", "strict R2", "strict R3", "full model", "ablations"], fontsize=5.0, loc="lower right", ncol=2, handletextpad=0.3, columnspacing=0.8)
+c.set_xlim(-1.5, max(pts.epoch) + 1.5); c.set_ylim(0.05, 0.5)
+c.legend([Line2D([], [], marker=MK[k], ls="", color=INK2, ms=3.2) for k in MK] + [Line2D([], [], marker="o", ls="", color=PPG, ms=3.2), Line2D([], [], marker="o", ls="", color=PPG, mfc="white", mec=PPG, ms=3.2), Line2D([], [], marker="o", ls="", color=GRAY, ms=3.2)],
+         ["strict R1", "strict R2", "strict R3", "full model", "full, new seeds", "ablations"], fontsize=5.0, loc="lower right", ncol=2, handletextpad=0.3, columnspacing=0.8)
 panel(c, "c", x=-0.3)
 pts.to_csv(DATA / "FIG4C_EPOCH_WITHIN_DRUG.csv", index=False)
 print("epoch-1 runs", int((pts.epoch == 1).sum()), "by replicate", pts[pts.epoch == 1].run.value_counts().to_dict(), "| wd range epoch1", pts[pts.epoch == 1].wd.agg(["min", "max"]).round(2).tolist(), "later", pts[pts.epoch > 1].wd.agg(["min", "max"]).round(2).tolist())

@@ -2,12 +2,23 @@
 
 Code, locked predictions and the `dcboot` package for the article
 
-> Akondo MN *et al.* Drug sampling limits model comparison in cold-start cancer drug response prediction. *In preparation* (2026).
+> Akondo MN *et al.* Drug-level uncertainty in cold-start benchmarks of cancer drug response models: a locked evaluation protocol. Submitted to *PLOS Computational Biology* (2026).
 
 The study evaluates seven models (global mean, Ridge, XGBoost, GCNPath, DeepFusionCDR, HypergraphCDR and PPG-DRN) on GDSC2 under
 strict drug- and cell-blind, scaffold drug-blind and cell-blind splits, with every checkpoint locked before a single test read.
 A two-way (drug × cell) cluster bootstrap, power analysis and variance decomposition show how much of the test uncertainty comes
 from the small number of unseen drugs. The findings are replicated on CTRPv2 and checked against an external ChEMBL 33 audit.
+
+## Changes in v1.0.2
+
+Analyses added for the internal review of the manuscript (all on locked predictions; every new model run was locked before
+its single test read): BCa and t-based interval calibration (`analysis/review1/s2b_simulation_bca.py`,
+`s11_t_interval_verdicts.py`); five training seeds of PPG-DRN per strict replicate (`kaggle_cells/gdsc2/PPG_SEED2_cell.py`,
+`data/ppg_drn/seeds2`, `analysis/review1/s8b_seed_variance_5seeds.py`) and a crossed random-effects decomposition of the
+error (`s12_crossed_variance_decomposition.py`); CTRPv2 replication with training-only cell features
+(`kaggle_cells/ctrp/P9A_ctrp_trainonly_pca_cell.py`, `data/ctrp/P9A`); decomposition of the external error
+(`analysis/posthoc/external_decomposition.py`); training histories of all deep models (`data/deep_models`); updated figure
+scripts. Model checkpoints of the new seed runs are attached to the GitHub release as `PPG_SEED2_CHECKPOINTS.zip`.
 
 ## Quick start
 
@@ -50,9 +61,11 @@ re-reading the test labels would break the single-read design. All analyses star
 dcboot/            Python package: two-way cluster bootstrap, Holm correction, power and variance decomposition (MIT)
 analysis/
   e11_main/        main bootstrap and paired comparisons (protocol.json: B = 2000, seed 20261101)
-  review1/         power, variance decomposition, calibration simulation; expected/ holds the archived outputs
+  review1/         power, variance decomposition, calibration (percentile, BCa, t), t-interval verdicts, seed variance
+                   (five seeds), crossed random-effects decomposition, ablation table; expected/ holds archived outputs
   ctrp/            CTRPv2 replication: re-evaluation of the locked predictions (same code as the Kaggle cell C3)
-  posthoc/         within-range, ranking granularity, selected epochs, pathway consensus and drug case studies
+  posthoc/         within-range, ranking granularity, selected epochs, pathway consensus, drug case studies and
+                   decomposition of the external error
   figures/         figure scripts and shared style
 kaggle_cells/      the cells that produced the frozen data, locked models and predictions (see kaggle_cells/README.md)
 data/              archived predictions and audit tables (see data/README.md)

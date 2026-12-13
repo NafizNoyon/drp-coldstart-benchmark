@@ -1,0 +1,14 @@
+{
+  "stage": "P9A",
+  "protocol_sha256": "b95cd18fc847794b34cb8f6c016481c36d5525129f1c90f6644f69f29bf13aed",
+  "split_sha256": "cb7fa633dd4645affcb4cce8ac4a9c008dd0c7cd21e5bef6416225fbcdd54bec",
+  "test_labels_used": false,
+  "predictions": {
+    "R1": "2d9671c94d59dbaef958226f10c52ad74a8b605a2f15e6fd5aaf173c09c73b08",
+    "R2": "b538c92f8e4c4a61de958435488d56e5ad54383a12e349fd82244e55c19fbe0b",
+    "R3": "8dc40b1c88f86f3a802149526707ece0bae25b21aead5ddfe2456337e07267b8",
+    "R4": "3b0a5841067109f3e148bc2b07e25ef7f67fd78d28bb44f8ffd3a91d65bea8b2",
+    "R5": "f4a3ad9810ba62abd8c2763885e781043c85cc31b3d34b2be58003e69f321588"
+  },
+  "locked_at": "2026-12-13T10:48:56Z"
+}

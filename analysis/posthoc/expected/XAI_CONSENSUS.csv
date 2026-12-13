@@ -19,8 +19,8 @@ PATHWAY_MATRIX_INDEX,SR1,SR2,SR3,Scaffold,Cell,MEDIAN,RUNS_TOP5,PATHWAY
 101,4,71,64,66,23,64,5,Acrosome Reaction and Sperm:Oocyte Membrane Binding
 1470,417,35,65,24,95,65,4,MET activates RAP1 and RAC1
 697,162,25,66,18,135,66,3,p130Cas linkage to MAPK signaling for integrins
-1689,237,366,44,67,55,67,3,(not in any top-30 list)
-2102,32,697,1086,62,67,67,3,(not in any top-30 list)
+1689,237,366,44,67,55,67,3,FOXO-mediated transcription of cell death genes
+2102,32,697,1086,62,67,67,3,Diseases of the urea cycle
 1369,38,72,338,310,9,72,3,Ketone body metabolism
 1730,72,901,20,470,76,76,3,Signaling by MAPK mutants
 1030,53,18,1648,158,77,77,3,IkBA variant leads to EDA-ID

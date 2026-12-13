@@ -1,0 +1,34 @@
+{
+  "stage": "E10R",
+  "runs": [
+    "STRICT_DOUBLE_BLIND_R1",
+    "STRICT_DOUBLE_BLIND_R2",
+    "STRICT_DOUBLE_BLIND_R3",
+    "SCAFFOLD_DRUG_BLIND_R1",
+    "CELL_BLIND_R1"
+  ],
+  "steps": 32,
+  "pairs": 1500,
+  "sample_seed": 10001,
+  "k": [
+    0.05,
+    0.1
+  ],
+  "random_sets": 5,
+  "permutations": 200,
+  "rankings": [
+    "IG_ZERO",
+    "IG_TRAINMEAN",
+    "ATTENTION",
+    "MAGNITUDE"
+  ],
+  "deletion_baselines": [
+    "ZERO",
+    "TRAINMEAN"
+  ],
+  "random_controls": [
+    "UNIFORM",
+    "MAGNITUDE_MATCHED"
+  ],
+  "labels_read": false
+}

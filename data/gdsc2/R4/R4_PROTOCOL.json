@@ -1,0 +1,90 @@
+{
+  "stage": "R4-CLASSICAL",
+  "added_after_unblinding": true,
+  "selection": "validation RMSE only",
+  "ridge_alphas": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0,
+    10000.0
+  ],
+  "xgb_grid": [
+    {
+      "max_depth": 4,
+      "min_child_weight": 1,
+      "learning_rate": 0.03
+    },
+    {
+      "max_depth": 4,
+      "min_child_weight": 1,
+      "learning_rate": 0.1
+    },
+    {
+      "max_depth": 4,
+      "min_child_weight": 10,
+      "learning_rate": 0.03
+    },
+    {
+      "max_depth": 4,
+      "min_child_weight": 10,
+      "learning_rate": 0.1
+    },
+    {
+      "max_depth": 6,
+      "min_child_weight": 1,
+      "learning_rate": 0.03
+    },
+    {
+      "max_depth": 6,
+      "min_child_weight": 1,
+      "learning_rate": 0.1
+    },
+    {
+      "max_depth": 6,
+      "min_child_weight": 10,
+      "learning_rate": 0.03
+    },
+    {
+      "max_depth": 6,
+      "min_child_weight": 10,
+      "learning_rate": 0.1
+    },
+    {
+      "max_depth": 8,
+      "min_child_weight": 1,
+      "learning_rate": 0.03
+    },
+    {
+      "max_depth": 8,
+      "min_child_weight": 1,
+      "learning_rate": 0.1
+    },
+    {
+      "max_depth": 8,
+      "min_child_weight": 10,
+      "learning_rate": 0.03
+    },
+    {
+      "max_depth": 8,
+      "min_child_weight": 10,
+      "learning_rate": 0.1
+    }
+  ],
+  "xgb_fixed": {
+    "objective": "reg:squarederror",
+    "n_estimators": 3000,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "tree_method": "hist",
+    "early_stopping_rounds": 50,
+    "eval_metric": "rmse",
+    "verbosity": 0
+  },
+  "pca": "48 components per omics, fitted on training cell lines only",
+  "pair_interface_sha256": "e1d5c6ea449c068e8ddc2159eed0fe0f319bf2811c095665423b3c9448fbbb36"
+}
