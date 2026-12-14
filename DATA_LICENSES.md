@@ -9,6 +9,7 @@ article.
 |---|---|---|---|
 | `data/gdsc2/STEP12/` | Frozen GDSC2 response table (released ln IC50 values, assay-range flags, quality policy) | GDSC2, Wellcome Sanger Institute | GDSC data-sharing and usage terms (https://www.cancerrxgene.org/legal); non-commercial research use; no resale or commercial services |
 | `data/gdsc2/` (other files), `data/ppg_drn/`, `data/deep_models/` | Split assignments, model predictions, training histories and labels of test pairs | GDSC2 responses; DepMap 26Q1 omics; Reactome pathways | GDSC terms as above; DepMap public data (Broad Institute) CC BY 4.0; Reactome CC BY 4.0 |
+| `data/gdsc2/P10/PPG1_DRUG_PATHWAY_PRIOR.npz` | Binary drug–pathway target prior | ChEMBL 37 (mechanisms and binding assays), UniProt, Reactome | ChEMBL: CC BY-SA 3.0; this file is shared under CC BY-SA 3.0 |
 | `data/external/` | External cohort pairs, predictions and labels | ChEMBL release 33 (labels), ChEMBL 33 and 37 (target priors) | ChEMBL: CC BY-SA 3.0. Files in this folder are shared under CC BY-SA 3.0 |
 | `data/ctrp/` | CTRPv2 splits, predictions and evaluation outputs | CTRPv2 as released with DrEval (Zenodo 10.5281/zenodo.23159774) | Terms of the Zenodo record and of the original CTRP release (Broad Institute) |
 

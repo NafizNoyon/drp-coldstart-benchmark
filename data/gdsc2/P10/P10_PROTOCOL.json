@@ -1,0 +1,45 @@
+{
+  "stage": "P10",
+  "added_after_unblinding": true,
+  "label": "GDSC2 AUC (mean over the records averaged for the ln IC50 label)",
+  "first_read_of_gdsc2_auc_test_labels": true,
+  "models": [
+    "GLOBAL_MEAN",
+    "DRUG_MEAN",
+    "CELL_MEAN",
+    "RIDGE_ALPHA0P1",
+    "RIDGE_TUNED",
+    "XGBOOST"
+  ],
+  "ridge_alphas": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0,
+    10000.0
+  ],
+  "xgboost": {
+    "objective": "reg:squarederror",
+    "n_estimators": 250,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "min_child_weight": 1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.0,
+    "tree_method": "hist",
+    "verbosity": 0
+  },
+  "selection": "validation RMSE only",
+  "features": "Morgan 1024 + 3x48 PCA on training cells + 2 CNV covariates",
+  "pairs_without_verified_auc": "excluded from training, validation and test",
+  "pair_interface_sha256": "e1d5c6ea449c068e8ddc2159eed0fe0f319bf2811c095665423b3c9448fbbb36",
+  "master_sha256": "ddfb527f47b004faf955178ee3e24f5c906f496bb6b88095c9e7e5f688cadcdc",
+  "auc_link": {
+    "pairs": 135106,
+    "verified": 135106
+  }
+}

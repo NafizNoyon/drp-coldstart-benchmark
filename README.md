@@ -9,6 +9,14 @@ strict drug- and cell-blind, scaffold drug-blind and cell-blind splits, with eve
 A two-way (drug × cell) cluster bootstrap, power analysis and variance decomposition show how much of the test uncertainty comes
 from the small number of unseen drugs. The findings are replicated on CTRPv2 and checked against an external ChEMBL 33 audit.
 
+## Changes in v1.0.4
+
+Integrity check, remaining items: `kaggle_cells/gdsc2/P10_auc_and_prior_cell.py` (classical models refitted with the GDSC2 AUC
+label on all 15 frozen splits, predictions locked before the single read of the AUC test labels; export of the frozen
+drug-pathway prior), outputs in `data/gdsc2/P10`, `analysis/review1/s14_prior_enrichment_intervals.py` (prior enrichment with
+drug-resampled intervals; needs the E10 release asset of v1.0.1) and `analysis/review1/s15_gdsc2_auc_label.py` (two-way
+bootstrap for the AUC label). S1 Appendix Section S28.
+
 ## Changes in v1.0.3
 
 Integrity check before submission (all on archived predictions; no retraining and no new test read):
