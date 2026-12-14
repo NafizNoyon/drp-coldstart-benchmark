@@ -9,6 +9,13 @@ strict drug- and cell-blind, scaffold drug-blind and cell-blind splits, with eve
 A two-way (drug × cell) cluster bootstrap, power analysis and variance decomposition show how much of the test uncertainty comes
 from the small number of unseen drugs. The findings are replicated on CTRPv2 and checked against an external ChEMBL 33 audit.
 
+## Changes in v1.0.3
+
+Integrity check before submission (all on archived predictions; no retraining and no new test read):
+`analysis/review1/s13_integrity_check.py` (seed-averaged PPG-DRN over five seeds; two-way bootstrap for within-drug
+ranking; S1 Appendix Section S27), `analysis/figures/fig9_external.py` (Fig 5 with pooled, drug-level and within-drug
+ranking by similarity), `DATA_LICENSES.md` (licence of every data folder) and exact versions in `requirements.txt`.
+
 ## Changes in v1.0.2
 
 Analyses added for the internal review of the manuscript (all on locked predictions; every new model run was locked before
@@ -89,7 +96,8 @@ give the same numbers; the bootstrap uses `numpy.random.default_rng` with fixed 
 
 ## Licence and citation
 
-Code: MIT (`LICENSE`). Please cite the article and the Zenodo archive (`CITATION.cff`). Data from GDSC2, DepMap, Reactome,
-ChEMBL and CTRPv2 remain under their original licences.
+Code: MIT (`LICENSE`). Please cite the article and the Zenodo archive (`CITATION.cff`). The data files are not covered by the
+MIT licence: each data folder, its source and the source's terms are listed in `DATA_LICENSES.md` (files derived from
+ChEMBL are shared under CC BY-SA 3.0; GDSC-derived files are for non-commercial research under the GDSC terms).
 
 Contact: Md Nafiz Akondo (ORCID 0009-0007-7956-4173).

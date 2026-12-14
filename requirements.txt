@@ -1,6 +1,8 @@
-numpy>=1.22
-pandas>=1.4
-scipy>=1.8
-pyarrow>=10
-matplotlib>=3.6
-pytest>=7
+# Exact versions of the environment in which reproduce.sh passed (Python 3.13.18; 14 December 2026).
+# These cover the statistical analyses and figures. Model training ran on Kaggle (NVIDIA T4); see S1 Appendix Section S12.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+pyarrow==26.0.1
+matplotlib==3.11.2
+pytest==9.1.1
